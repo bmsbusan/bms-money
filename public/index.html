@@ -1,875 +1,1163 @@
 <!DOCTYPE html>
+
 <html lang="ko">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-<title>비엠에스코리아 부산지사 | 작업내역/업무일지</title>
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
-<link rel="manifest" href="/manifest.json" />
-<meta name="theme-color" content="#1b3a80" />
-<link rel="stylesheet" href="/style.css" />
-</head>
+<!-- BMS_BUILD: 2026-08-28-8 (작업사진 갤러리 칸 크기 통일) -->
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<meta content="#183a8f" name="theme-color"/>
+<title>비엠에스코리아 부산지사 | 건물관리 전문기업</title>
+<meta content="건물종합관리업·건물위생관리업·소독(방역)업·저수조 청소업. 비엠에스코리아 부산지사" name="description"/>
+<link href="https://www.bmskoreabusan.co.kr/" rel="canonical"/>
+
+<!-- 파비콘 / 브라우저·검색결과 아이콘 -->
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/img/icon-16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/img/icon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/img/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/site.webmanifest" rel="manifest"/>
+
+<!-- 카카오톡 · 페이스북 등 링크 공유 시 요약 카드 -->
+<meta content="website" property="og:type"/>
+<meta content="비엠에스코리아 부산지사 | 건물관리 전문기업" property="og:title" id="ogTitle"/>
+<meta content="건물종합관리업·건물위생관리업·소독(방역)업·저수조 청소업. 비엠에스코리아 부산지사" property="og:description" id="ogDesc"/>
+<meta content="https://www.bmskoreabusan.co.kr/" property="og:url"/>
+<meta content="비엠에스코리아 부산지사" property="og:site_name"/>
+<meta content="ko_KR" property="og:locale"/>
+<meta content="https://www.bmskoreabusan.co.kr/img/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="BMS 비엠에스코리아 부산지사 로고" property="og:image:alt"/>
+
+<!-- 트위터(X) 카드 -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="비엠에스코리아 부산지사 | 건물관리 전문기업" name="twitter:title" id="twTitle"/>
+<meta content="건물종합관리업·건물위생관리업·소독(방역)업·저수조 청소업. 비엠에스코리아 부산지사" name="twitter:description" id="twDesc"/>
+<meta content="https://www.bmskoreabusan.co.kr/img/og-image.png" name="twitter:image"/>
+
+<!-- 구글 검색결과에 로고가 뜨도록 하는 구조화 데이터 -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"비엠에스코리아 부산지사","url":"https://www.bmskoreabusan.co.kr/","logo":"https://www.bmskoreabusan.co.kr/img/og-image.png","image":"https://www.bmskoreabusan.co.kr/img/og-image.png","telephone":"1588-4514","email":"bms4477@naver.com","address":{"@type":"PostalAddress","streetAddress":"연수로 376, 2층","addressLocality":"수영구","addressRegion":"부산광역시","addressCountry":"KR"}}
+</script>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+ --forest:#183a8f;--forest2:#2b55b1;--leaf:#5878c7;--tea:#8ca0d6;
+ --gold:#d5a658;--gold-soft:#fff0a0;--gold-mid:#f2d389;--gold-deep:#9c6e3c;--gold-sheen:linear-gradient(135deg,#fff0a0 0%,#f6db95 24%,#dcb366 54%,#be8f4c 78%,#9c6e3c 100%);--gold-grad:linear-gradient(135deg,#fef09f 0%,#f2d389 26%,#d5a658 58%,#c09755 78%,#9c6e3c 100%);--gold-grad-strong:linear-gradient(135deg,#fff4b6 0%,#f4db96 24%,#ddb367 56%,#c1904d 80%,#9c6e3c 100%);--cream:#f7f4ec;--paper:#fffdf8;--ink:#1b241f;--muted:#69758f;--line:#dedfd9;--white:#fff;
+ --max:1280px;--header:82px;--radius:22px;--shadow:0 22px 60px rgba(24,54,120,.12)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.65;word-break:keep-all;overflow-x:hidden}body.menu-open{overflow:hidden}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}img{display:block;width:100%}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.serif{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-weight:700}.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.eyebrow:before{content:"";width:38px;height:1px;background:linear-gradient(90deg,#eadfc8 0%,#b6915c 100%)}
+/* header */
+.header{position:fixed;left:0;right:0;top:0;z-index:1000;height:var(--header);background:#0d234f;border-bottom:1px solid rgba(255,255,255,.10);transition:.3s}.header.scrolled{box-shadow:0 12px 32px rgba(11,31,78,.28)}.header-inner{height:100%;width:min(1440px,calc(100% - 48px));margin:auto;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:15px;min-width:270px}.brand-mark{width:auto;height:calc(var(--header) - 30px);max-height:56px;max-width:150px;flex:0 0 auto;object-fit:contain;object-position:left center;filter:drop-shadow(0 2px 10px rgba(156,110,60,.2))}.brand-copy b{display:block;font-size:18px;color:#fff;letter-spacing:-.03em}.brand-copy small{display:block;font-size:10px;color:rgba(255,255,255,.76);letter-spacing:.08em;margin-top:1px}.desktop-nav{display:flex;align-items:center;gap:6px}.desktop-nav a{position:relative;padding:13px 14px;font-size:14px;font-weight:600;color:rgba(255,255,255,.95);white-space:nowrap}.desktop-nav a:after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:2px;background:var(--gold-grad);transform:scaleX(0);transition:.25s}.desktop-nav a.active:after,.desktop-nav a:hover:after{transform:scaleX(1)}.desktop-nav .call{margin-left:10px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:11px 20px;background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}.desktop-nav .call:after{display:none}.menu-btn{display:none;width:46px;height:46px;border:0;background:none;padding:10px}.menu-btn i{display:block;height:2px;background:#fff;margin:6px 0;border-radius:2px}.mobile-drawer{position:fixed;inset:0 0 0 auto;width:min(370px,88vw);z-index:1200;background:var(--forest);color:#fff;padding:24px 28px 36px;transform:translateX(105%);transition:.4s cubic-bezier(.16,1,.3,1);display:flex;flex-direction:column}.menu-open .mobile-drawer{transform:none}.menu-veil{position:fixed;inset:0;background:rgba(11,31,78,.48);z-index:1150;opacity:0;pointer-events:none;transition:.3s}.menu-open .menu-veil{opacity:1;pointer-events:auto}.drawer-close{align-self:flex-end;width:44px;height:44px;border:0;background:none;color:#fff;font-size:29px}.mobile-drawer nav{margin-top:28px;display:flex;flex-direction:column}.mobile-drawer nav a{font-weight:700;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:21px;padding:15px 4px;border-bottom:1px solid rgba(255,255,255,.15)}.drawer-contact{margin-top:auto;color:rgba(255,255,255,.7);font-size:13px}.drawer-contact b{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--gold-deep);background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:25px;display:block;margin:5px 0 12px}
+/* views */
+.view{display:none;padding-top:var(--header)}.view.active{display:block}.page-hero{position:relative;min-height:520px;color:#fff;display:flex;align-items:flex-end;overflow:hidden}.page-hero img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:center bottom}.page-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,35,89,.86),rgba(14,35,89,.38) 60%,rgba(14,35,89,.2))}.page-hero .inner{position:relative;z-index:2;padding:110px 0 78px}.page-hero h1{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:clamp(38px,5vw,68px);line-height:1.24;letter-spacing:-.038em;margin:22px 0 14px}.page-hero p{max-width:680px;color:rgba(255,255,255,.82);font-size:17px}
+/* hero slider */
+.hero{position:relative;height:calc(100vh - var(--header));min-height:680px;max-height:940px;overflow:hidden;background:var(--forest)}.hero-slide{position:absolute;inset:0;opacity:0;transform:scale(1.035);transition:opacity .85s ease,transform 6.5s ease;pointer-events:none}.hero-slide.active{opacity:1;transform:scale(1);pointer-events:auto}.hero-slide img{height:100%;object-fit:cover;object-position:center bottom}.hero-slide:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,37,96,.86) 0%,rgba(12,37,96,.58) 47%,rgba(12,37,96,.2) 73%,rgba(12,37,96,.08)),linear-gradient(0deg,rgba(10,31,82,.45),transparent 45%)}.hero-content{position:absolute;z-index:3;left:max(24px,calc((100vw - var(--max))/2));top:50%;transform:translateY(-46%);max-width:760px;color:#fff}.hero-kicker{font-size:12px;letter-spacing:.23em;font-weight:800;color:var(--gold-deep);background:var(--gold-sheen);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:20px}.hero-title{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:clamp(44px,5.8vw,82px);line-height:1.15;letter-spacing:-.042em;margin:0}.hero-title .line{display:block;overflow:hidden;padding-bottom:.05em}.hero-title .line span,.hero-copy,.hero-actions{display:block;transform:translateY(110%);opacity:0}.hero-slide.active .hero-title .line span{animation:heroLine .9s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(var(--i)*.11s + .16s)}.hero-slide.active .hero-copy{animation:heroLine .8s .58s cubic-bezier(.16,1,.3,1) forwards}.hero-slide.active .hero-actions{animation:heroLine .8s .72s cubic-bezier(.16,1,.3,1) forwards}.hero-copy{max-width:620px;font-size:17px;color:rgba(255,255,255,.82);margin-top:22px}.hero-actions{display:flex!important;gap:12px;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 26px;border-radius:999px;border:1px solid transparent;font-size:14px;font-weight:700;transition:.25s}.btn-primary{background:var(--gold-grad);color:var(--forest);box-shadow:0 12px 28px rgba(146,110,69,.22)}.btn-primary:hover{background:var(--gold-grad-strong);box-shadow:0 16px 34px rgba(146,110,69,.28);transform:translateY(-2px)}.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.04)}.btn-ghost:hover{background:rgba(255,255,255,.13)}.hero-ui{position:absolute;z-index:5;right:max(24px,calc((100vw - var(--max))/2));bottom:42px;display:flex;align-items:center;gap:16px;color:#fff}.hero-count{font-weight:700;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:13px;letter-spacing:.08em}.hero-progress{width:160px;height:1px;background:rgba(255,255,255,.35);position:relative}.hero-progress i{display:block;height:100%;background:var(--gold-grad);width:20%;transition:.45s}.circle-btn{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(16,40,102,.3);color:#fff;font-size:23px;transition:.2s}.circle-btn:hover{background:rgba(255,255,255,.14)}.hero-scroll{position:absolute;z-index:4;left:max(24px,calc((100vw - var(--max))/2));bottom:42px;color:rgba(255,255,255,.75);font-size:11px;letter-spacing:.15em;display:flex;align-items:center;gap:12px}.hero-scroll i{width:38px;height:1px;background:var(--gold-grad)}
+@keyframes heroLine{to{transform:none;opacity:1}}
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1)}.reveal.in{opacity:1;transform:none}.reveal-title .line{display:block;overflow:hidden;padding-bottom:.05em}.reveal-title .line>span{display:block;transform:translateY(112%);transition:transform 1s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*.11s)}.reveal-title.in .line>span{transform:none}
+/* global sections */
+.section{padding:120px 0}.section.paper{background:var(--paper)}.section.green{background:var(--forest);color:#fff}.section-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}.section-head h2{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:clamp(32px,4.2vw,54px);line-height:1.28;letter-spacing:-.042em;margin:16px 0 0;color:var(--forest)}.green .section-head h2{color:#fff}.section-head p{font-size:16px;color:var(--muted);max-width:580px;margin:0}.green .section-head p{color:rgba(255,255,255,.68)}
+/* intro statement */
+.statement{padding:110px 0 100px;background:var(--paper)}.statement .serif{font-size:clamp(32px,5vw,66px);line-height:1.42;letter-spacing:-.042em;color:var(--forest);max-width:1080px;margin:0}.statement .sub{margin-top:34px;color:var(--muted);font-size:15px;max-width:690px}
+/* services */
+.service-list{border-top:1px solid var(--line)}.service-row{display:grid;grid-template-columns:72px minmax(0,1fr) 1.15fr;gap:24px;align-items:start;padding:38px 0;border-bottom:1px solid var(--line);min-height:210px}.service-no{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#183a8f!important;-webkit-text-fill-color:#183a8f!important;background:none!important;font-size:clamp(25px,3vw,38px);line-height:1.15;letter-spacing:-.03em;padding-top:1px}.service-row h3{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--forest);font-size:clamp(25px,3vw,38px);line-height:1.15;margin:0;letter-spacing:-.03em}.service-row p{margin:18px 0 0;color:var(--muted);font-size:14px}.service-thumb{height:310px;border-radius:16px;overflow:hidden;align-self:center}.service-thumb img{height:100%;object-fit:cover;object-position:center bottom;transition:.8s}.service-row:hover img{transform:scale(1.055)}
+/* site carousel */
+.site-carousel{overflow:visible}.site-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(24px,calc((100vw - var(--max))/2)) 24px;scrollbar-width:none}.site-track::-webkit-scrollbar{display:none}.site-card{flex:0 0 min(390px,82vw);scroll-snap-align:start;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 12px 45px rgba(24,58,143,.08);transition:.35s}.site-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}.site-image{position:relative;aspect-ratio:1/1;overflow:hidden}.site-image img{height:100%;object-fit:cover;object-position:center bottom;transition:.8s}.site-card:hover .site-image img{transform:scale(1.04)}.site-badge{position:absolute;top:16px;left:16px;background:rgba(255,253,248,.9);color:var(--forest);font-size:11px;font-weight:800;padding:7px 12px;border-radius:999px}.site-body{padding:23px 24px 25px}.site-body h3{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--forest);font-size:22px;margin:0 0 7px;letter-spacing:-.03em}.site-body p{font-size:13px;color:var(--muted);margin:0}.carousel-controls{width:min(var(--max),calc(100% - 48px));margin:20px auto 0;display:flex;justify-content:flex-end;gap:10px}.carousel-controls button{width:50px;height:50px;border-radius:50%;border:1px solid #c9cec9;background:#fff;color:var(--forest);font-size:22px}
+/* values */
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.value-card{padding:40px 32px;border:1px solid rgba(255,255,255,.15);border-radius:18px;min-height:270px;background:rgba(255,255,255,.035)}.value-card small{color:var(--gold-deep);background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-weight:800;letter-spacing:.18em}.value-card h3{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:26px;margin:24px 0 15px}.value-card p{color:rgba(255,255,255,.67);font-size:14px}.value-card .arrow{display:inline-flex;margin-top:28px;width:42px;height:42px;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.25);border-radius:50%}
+/* site grid */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:42px}.filter-btn{border:1px solid #d5dced;background:#fff;color:#5f6f96;padding:11px 19px;border-radius:999px;font-size:13px;font-weight:700}.filter-btn.active{background:var(--forest);border-color:var(--forest);color:#fff}.site-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.grid-card{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #e2e3de;transition:.35s}.grid-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}.grid-photo{aspect-ratio:1/1;position:relative;overflow:hidden}.grid-photo img{height:100%;object-fit:cover;object-position:center bottom;transition:.7s}.grid-card:hover .grid-photo img{transform:scale(1.045)}.grid-photo .tag{position:absolute;top:16px;left:16px;padding:7px 11px;background:rgba(255,253,248,.9);border-radius:999px;font-size:10.5px;font-weight:800;color:var(--forest)}.grid-info{padding:24px}.grid-info h3{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--forest);font-size:22px;margin:0 0 7px}.grid-info address{font-style:normal;font-size:13px;color:var(--muted);min-height:42px}.map-actions{display:flex;gap:8px;margin-top:18px}.map-actions a{font-size:11.5px;font-weight:700;border:1px solid #d9dfef;border-radius:999px;padding:8px 12px}.map-actions a:hover{border-color:var(--forest);color:var(--forest)}.photo-note{margin-top:32px;border-left:3px solid #c9b387;background:linear-gradient(90deg,rgba(238,231,216,.68) 0%,rgba(255,255,255,1) 26%);padding:18px 20px;color:var(--muted);font-size:13px}
+/* gallery/cartoon */
+.gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}.art-card{background:#fff;border:1px solid #e2e4df;border-radius:18px;overflow:hidden;transition:.35s}.art-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.art-wrap{aspect-ratio:1.08/1;background:#edf1fb;position:relative;overflow:hidden}.art-wrap svg{width:100%;height:100%;display:block}.art-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.art-caption{padding:15px 13px 17px;text-align:center;color:var(--forest);font-size:13px;font-weight:700}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:54px}.process-card{position:relative;border-top:0;padding:23px 6px}.process-card:before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:var(--gold-grad)}.process-card b{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--forest);font-size:19px}.process-card p{color:var(--muted);font-size:13px;margin:9px 0 0}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}.contact-panel{background:var(--forest);color:#fff;border-radius:26px;padding:46px}.contact-panel h2{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:37px;letter-spacing:-.03em;margin:0 0 25px}.contact-list{display:grid;gap:18px}.contact-list div{padding-bottom:17px;border-bottom:1px solid rgba(255,255,255,.14)}.contact-list small{display:block;color:rgba(255,255,255,.55);font-size:11px;letter-spacing:.08em}.contact-list b,.contact-list a{display:block;color:#fff;font-size:18px;margin-top:5px}.form-card{background:#fff;border:1px solid #e0e2dd;border-radius:26px;padding:42px}.form-card h3{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--forest);font-size:30px;margin:0 0 30px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{margin-bottom:16px}.field label{display:block;font-size:12px;font-weight:800;color:var(--forest);margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #d5d9d5;border-radius:10px;background:#fff;padding:13px 14px;color:var(--ink)}.field textarea{height:135px;resize:vertical}.form-card .btn{border:0}.form-card .btn:disabled{opacity:.6;cursor:wait}.hp-field{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}.form-status{margin:14px 0 0;font-size:14px;font-weight:700;line-height:1.6;min-height:1px}.form-status.ok{color:#1d7a46}.form-status.err{color:#c0392b}.map-strip{margin-top:20px;border-radius:15px;background:var(--paper);padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px;color:var(--muted);font-size:13px}.map-strip a{color:var(--forest);font-weight:800;white-space:nowrap}
+/* CTA/footer */
+.cta-section{padding:90px 0;background:linear-gradient(90deg,#ffffff 0%,#fffdf9 18%,#fbf6ec 46%,#f4ebd8 76%,#ead9b7 100%)}.cta-row-big{display:flex;align-items:center;justify-content:space-between;gap:34px}.cta-row-big h2{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:var(--forest);font-size:clamp(30px,4vw,52px);line-height:1.3;letter-spacing:-.038em;margin:0}.cta-row-big .btn{background:var(--forest);color:#fff;box-shadow:0 12px 28px rgba(11,31,78,.16)}.footer{background:#0d234f;color:rgba(255,255,255,.63);padding:68px 0 35px}.footer-top{display:flex;justify-content:space-between;gap:50px;flex-wrap:wrap}.footer-brand b{font-weight:800;font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#fff;font-size:22px}.footer-brand p{font-size:13px;line-height:1.9}.footer-links{display:flex;gap:42px}.footer-links a{display:block;color:rgba(255,255,255,.72);font-size:13px;margin:6px 0}.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding-top:22px;font-size:11px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+/* responsive */
+@media(max-width:1100px){.desktop-nav a{padding:13px 8px}.desktop-nav a:after{left:8px;right:8px}.brand{min-width:auto}.site-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){:root{--header:70px}.desktop-nav{display:none}.menu-btn{display:block}.header-inner{width:calc(100% - 32px)}.brand-mark{height:38px;max-width:110px}.brand-copy b{font-size:15px}.brand-copy small{display:none}.hero{min-height:650px;height:calc(100svh - var(--header));max-height:none}.hero-content{left:24px;right:24px;max-width:none;top:48%}.hero-title{font-size:clamp(39px,9vw,60px)}.hero-copy{font-size:15px}.hero-ui{right:22px;bottom:26px}.hero-progress{width:80px}.hero-scroll{display:none}.section{padding:86px 0}.statement{padding:84px 0}.section-head{grid-template-columns:1fr;gap:22px;margin-bottom:42px}.service-row{grid-template-columns:58px 1fr;gap:18px}.service-thumb{grid-column:1/-1;height:520px}.value-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.cta-row-big{align-items:flex-start;flex-direction:column}}
+@media(max-width:650px){.wrap{width:calc(100% - 32px)}.hero-title{font-size:39px;line-height:1.2}.hero-copy{margin-top:16px;font-size:14px}.hero-actions{margin-top:26px}.btn{min-height:47px;padding:0 20px}.hero-ui{gap:8px}.circle-btn{width:44px;height:44px}.hero-progress{display:none}.statement .serif{font-size:31px}.service-row{grid-template-columns:46px 1fr;gap:14px;padding:27px 0}.service-no,.service-row h3{font-size:25px}.service-thumb{height:440px}.site-grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.art-caption{font-size:12px}.process-grid{grid-template-columns:1fr}.contact-panel,.form-card{padding:30px 22px}.form-row{grid-template-columns:1fr}.page-hero{min-height:430px}.page-hero .inner{padding:80px 0 55px}.page-hero h1{font-size:38px}.page-hero p{font-size:14px}.cta-section{padding:64px 0}.footer-links{gap:20px;flex-wrap:wrap}.site-track{padding-left:16px;padding-right:16px}.carousel-controls{width:calc(100% - 32px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.reveal,.reveal-title .line>span{opacity:1!important;transform:none!important;transition:none!important}.hero-slide{transition:none!important}.hero-slide.active .hero-title .line span,.hero-slide.active .hero-copy,.hero-slide.active .hero-actions{animation:none!important;transform:none!important;opacity:1!important}}
+</style>
+<script src="/api/bootstrap"></script><style>
+/* BMS 관리자 편집 레이어 */
+:root{--ad-navy:#0d234f;--ad-navy2:#183a8f;--ad-gold:#d5a658;--ad-line:#dfe3ec}
+#adminEntry{display:inline-block;padding:6px 10px;margin:-6px -10px;opacity:.55;text-decoration:underline;text-underline-offset:3px;cursor:pointer;-webkit-tap-highlight-color:rgba(213,166,88,.3)}
+#adminEntry:hover{opacity:1}
+
+.ad-modal{position:fixed!important;top:0!important;left:0!important;width:100%!important;height:100%!important;z-index:9000;display:none;background:rgba(9,18,40,.8)}
+.ad-modal.on{display:block}
+.ad-card{position:fixed!important;top:50%!important;left:50%!important;transform:translate(-50%,-50%)!important;z-index:9001!important;width:calc(100% - 40px)!important;max-width:380px!important;max-height:90vh!important;overflow:auto!important;background:#fff!important;color:#1e2530!important;border-radius:18px;padding:30px 26px!important;box-shadow:0 30px 80px rgba(9,18,40,.45);opacity:1!important;visibility:visible!important}
+.ad-card h3{margin:0 0 4px;font-size:19px;color:var(--ad-navy)}
+.ad-card .ad-sub{margin:0 0 20px;font-size:13px;color:#69758f}
+.ad-field{margin-bottom:13px}
+.ad-field label{display:block;font-size:12px;font-weight:700;color:#69758f;margin-bottom:6px}
+.ad-field input,.ad-field textarea,.ad-field select{width:100%;padding:11px 13px;border:1px solid var(--ad-line);border-radius:10px;background:#fbfcfe;font-size:14px}
+.ad-field input:focus,.ad-field textarea:focus{outline:2px solid var(--ad-gold);outline-offset:1px;border-color:var(--ad-gold)}
+.ad-err{display:none;margin:0 0 12px;padding:9px 12px;border-radius:9px;background:#fdecea;color:#a3271b;font-size:13px}
+.ad-err.on{display:block}
+.ad-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border:1px solid transparent;border-radius:10px;background:#eef1f7;color:var(--ad-navy);font-size:13px;font-weight:700}
+.ad-btn:hover{background:#e2e7f1}
+.ad-btn.primary{background:var(--ad-navy2);color:#fff}
+.ad-btn.primary:hover{background:#12306f}
+.ad-btn.gold{background:var(--ad-gold);color:#3a2a10}
+.ad-btn.gold:hover{background:#c4954a}
+.ad-btn.ghost{background:transparent;border-color:var(--ad-line)}
+.ad-btn.danger{background:transparent;border-color:#f0c9c3;color:#a3271b}
+.ad-btn.full{width:100%;justify-content:center;padding:12px}
+.ad-btn[disabled]{opacity:.45;pointer-events:none}
+
+/* 하단 관리 바 */
+.ad-bar{position:fixed;left:0;right:0;bottom:0;z-index:8500;display:none;gap:8px;align-items:center;flex-wrap:wrap;
+  padding:10px 16px;background:var(--ad-navy);border-top:2px solid var(--ad-gold);box-shadow:0 -10px 30px rgba(9,18,40,.25)}
+body.ad-on .ad-bar{display:flex}
+body.ad-on{padding-bottom:78px}
+.ad-bar .ad-logo{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--ad-gold);margin-right:6px}
+.ad-tab{padding:8px 13px;border:1px solid rgba(255,255,255,.18);border-radius:9px;background:transparent;color:#fff;font-size:13px;font-weight:600}
+.ad-tab:hover{background:rgba(255,255,255,.1)}
+.ad-tab.on{background:var(--ad-gold);border-color:var(--ad-gold);color:#3a2a10}
+.ad-spacer{flex:1 1 auto}
+.ad-count{font-size:12px;color:#ffe9b8}
+.ad-bar .ad-btn{padding:9px 15px}
+
+/* 편집 하이라이트 */
+body.ad-text [data-t]{outline:1px dashed rgba(213,166,88,.85);outline-offset:2px;cursor:text;border-radius:3px;transition:background .15s}
+body.ad-text [data-t]:hover{background:rgba(213,166,88,.16)}
+body.ad-text [data-t]:focus{outline:2px solid var(--ad-gold);background:rgba(255,255,255,.9);color:#1b241f}
+[data-t].ad-changed{background:rgba(88,213,140,.16)}
+
+body.ad-img .ad-imgwrap{outline:2px dashed rgba(213,166,88,.9);outline-offset:-2px}
+.ad-swap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:60;
+  padding:9px 14px;border-radius:999px;border:0;background:rgba(13,35,79,.92);color:#fff;font-size:13px;font-weight:700;
+  box-shadow:0 6px 20px rgba(0,0,0,.3);white-space:nowrap;display:none}
+body.ad-img .ad-swap{display:block}
+.ad-swap:hover{background:var(--ad-gold);color:#3a2a10}
+.ad-relpos{position:relative}
+
+/* 패널 */
+.ad-panel{position:fixed;right:0;top:0;bottom:0;width:min(560px,100%);z-index:8600;background:#f7f8fb;
+  display:flex;flex-direction:column;transform:translateX(102%);transition:transform .28s ease;box-shadow:-16px 0 50px rgba(9,18,40,.25)}
+.ad-panel.on{transform:none}
+.ad-phead{display:flex;align-items:center;gap:10px;padding:16px 18px;background:var(--ad-navy);color:#fff}
+.ad-phead h4{margin:0;font-size:15px;flex:1}
+.ad-pbody{flex:1;overflow:auto;padding:16px 18px 90px;-webkit-overflow-scrolling:touch}
+.ad-pfoot{padding:12px 18px;background:#fff;border-top:1px solid var(--ad-line);display:flex;gap:8px}
+.ad-x{background:transparent;border:0;color:#fff;font-size:24px;line-height:1;padding:0 4px}
+.ad-hint{margin:0 0 14px;padding:11px 13px;border-radius:10px;background:#eaf0fd;color:#274a92;font-size:12.5px;line-height:1.6}
+
+.ad-item{background:#fff;border:1px solid var(--ad-line);border-radius:14px;padding:13px;margin-bottom:11px}
+.ad-item .ad-itop{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.ad-item .ad-no{width:26px;height:26px;border-radius:8px;background:var(--ad-navy2);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;flex:0 0 auto}
+.ad-item .ad-itop b{flex:1;font-size:13.5px;color:var(--ad-navy);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ad-mini{border:1px solid var(--ad-line);background:#fff;border-radius:8px;width:30px;height:30px;font-size:14px;color:#495b7d;flex:0 0 auto}
+.ad-mini:hover{background:#eef1f7}
+.ad-mini.del:hover{background:#fdecea;color:#a3271b;border-color:#f0c9c3}
+.ad-row{display:flex;gap:10px}
+.ad-row>*{flex:1;min-width:0}
+.ad-thumb{width:92px;height:66px;border-radius:9px;object-fit:cover;background:#e9edf5;border:1px solid var(--ad-line);cursor:pointer;flex:0 0 auto}
+.ad-thumb.ph{display:grid;place-items:center;font-size:11px;color:#8b97ae;text-align:center;padding:4px}
+.ad-imgrow{display:flex;gap:11px;align-items:flex-start}
+.ad-imgrow .ad-fields{flex:1;min-width:0}
+.ad-secs{display:flex;gap:6px;margin-bottom:14px}
+.ad-secs button{flex:1;padding:9px;border:1px solid var(--ad-line);background:#fff;border-radius:9px;font-size:13px;font-weight:600;color:#495b7d}
+.ad-secs button.on{background:var(--ad-navy2);border-color:var(--ad-navy2);color:#fff}
+
+.ad-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(14px);z-index:9500;
+  padding:12px 20px;border-radius:999px;background:var(--ad-navy);color:#fff;font-size:14px;font-weight:600;
+  box-shadow:0 12px 34px rgba(9,18,40,.35);opacity:0;pointer-events:none;transition:.25s;max-width:88vw;text-align:center}
+.ad-toast.on{opacity:1;transform:translateX(-50%)}
+.ad-toast.bad{background:#a3271b}
+
+.ad-busy{position:fixed;inset:0;z-index:9600;display:none;place-items:center;background:rgba(255,255,255,.72)}
+.ad-busy.on{display:grid}
+.ad-busy i{width:38px;height:38px;border:3px solid #dfe3ec;border-top-color:var(--ad-navy2);border-radius:50%;animation:adspin .8s linear infinite}
+@keyframes adspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ad-panel{transition:none}.ad-busy i{animation:none}}
+@media (max-width:640px){
+  .ad-bar{gap:6px;padding:8px 10px}
+  .ad-tab{padding:7px 10px;font-size:12px}
+  .ad-bar .ad-logo{display:none}
+  body.ad-on{padding-bottom:110px}
+}
+
+
+
+.ad-handle{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;font-size:18px;line-height:1;color:#8a96ad;padding:4px 2px;flex:0 0 auto}
+.ad-handle:hover{color:var(--ad-navy)}
+.ad-sorting{user-select:none;-webkit-user-select:none}.ad-sorting .ad-handle{cursor:grabbing}
+.ad-item.ad-dragging{opacity:.9;box-shadow:0 10px 30px rgba(24,58,143,.25);border-color:var(--ad-navy2);position:relative;z-index:2}
+
+.ad-ordbox{display:none;align-items:center;gap:8px;margin-right:auto;flex-wrap:wrap}
+body.ad-on .ad-ordbox{display:flex}
+body.ad-on .carousel-controls{flex-wrap:wrap;align-items:center}
+.carousel-controls .ad-ordbtn{width:auto;min-width:0;height:44px;padding:0 18px;border-radius:999px;white-space:nowrap;line-height:1;flex:0 0 auto;border:1px solid #c9cec9;background:#fff;color:#183a8f;font-weight:800;font-size:14px;cursor:pointer}
+.carousel-controls .ad-ordbtn.gold{display:none;background:#d5a658;border-color:#d5a658;color:#fff}
+.carousel-controls .ad-ordbox.on .ad-ordbtn.gold{display:inline-block}
+.ad-ordhint{display:none;font-size:13px;color:#495b7d}
+.ad-ordbox.on .ad-ordhint{display:inline}
+.site-track.ad-reorder{scroll-snap-type:none}
+.site-track.ad-reorder .site-card{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:2px dashed #d5a658;outline-offset:-2px}
+.site-track.ad-reorder .site-card:hover{transform:none}
+.site-track.ad-reorder .ad-swap{display:none!important}
+.site-track.ad-ordering .site-card{cursor:grabbing}
+.site-card.ad-lift{opacity:.75;transform:scale(.96)!important;box-shadow:0 18px 50px rgba(24,58,143,.3)}
+.ad-ordno{position:absolute;bottom:14px;left:14px;min-width:34px;height:34px;padding:0 8px;border-radius:17px;background:#183a8f;color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center;z-index:3}
+.ad-ordarrows{position:absolute;top:12px;right:12px;display:flex;gap:6px;z-index:3}
+.ad-ordarrows button{width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#183a8f;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer}
+@media(max-width:650px){.ad-ordbox{width:100%}.ad-ordhint{width:100%}}
+</style></head>
 <body>
+<header class="header" id="header">
+<div class="header-inner">
+<a aria-label="비엠에스코리아 부산지사 홈" class="brand" data-view-link="about" href="#about">
+<img alt="BMS 로고" class="brand-mark" data-i="logo" src="/img/logo-mark.png"/>
+<span class="brand-copy"><b data-t="t001">비엠에스코리아 부산지사</b><small data-t="t002">Building Management Services</small></span>
+</a>
+<nav aria-label="주 메뉴" class="desktop-nav">
+<a data-t="t003" data-view-link="about" href="#about">부산지사 소개</a><a data-t="t004" data-view-link="sites" href="#sites">관리 현장</a><a data-t="t005" data-view-link="disinfect" href="#disinfect">소독(방역)</a><a data-t="t006" data-view-link="tank" href="#tank">저수조 청소</a><a data-t="t007" data-view-link="support" href="#support">고객센터</a><a class="call" data-t="t008" href="tel:15884514">1588-4514</a>
+</nav>
+<button aria-label="메뉴 열기" class="menu-btn" id="menuBtn"><i></i><i></i><i></i></button>
+</div>
+</header>
+<div class="menu-veil" id="menuVeil"></div>
+<aside aria-label="모바일 메뉴" class="mobile-drawer">
+<button aria-label="메뉴 닫기" class="drawer-close" id="drawerClose">×</button>
+<nav><a data-t="t009" data-view-link="about" href="#about">부산지사 소개</a><a data-t="t010" data-view-link="sites" href="#sites">관리 현장</a><a data-t="t011" data-view-link="disinfect" href="#disinfect">소독(방역)</a><a data-t="t012" data-view-link="tank" href="#tank">저수조 청소</a><a data-t="t013" data-view-link="support" href="#support">고객센터</a></nav>
+<div class="drawer-contact">상담 대표번호<b data-t="t014">1588-4514</b>부산광역시 수영구 연수로 376, 2층<br/>bms4477@naver.com</div>
+</aside>
+<main>
+<!-- HOME -->
+<div class="view active" data-view="about">
+<section class="hero" id="hero">
+<div id="heroSlides"></div>
+<div class="hero-scroll"><i></i>SCROLL TO DISCOVER</div>
+<div class="hero-ui"><span class="hero-count"><b id="heroCurrent">01</b> / <span id="heroTotal">05</span></span><span class="hero-progress"><i id="heroProgress"></i></span><button aria-label="이전 슬라이드" class="circle-btn" id="heroPrev">‹</button><button aria-label="다음 슬라이드" class="circle-btn" id="heroNext">›</button></div>
+</section>
+<section class="statement">
+<div class="wrap">
+<div class="eyebrow reveal" data-t="t015">BMS KOREA · BUSAN</div>
+<p class="serif reveal-title" style="margin-top:24px"><span class="line" style="--i:0"><span data-t="t016">건물은 매일 조금씩 달라집니다.</span></span><span class="line" style="--i:1"><span data-t="t017">그래서 관리는, 매일 정확해야 합니다.</span></span></p>
+<p class="sub reveal" data-t="t018">비엠에스코리아 부산지사는 건물의 작은 변화까지 현장에서 확인하고 기록합니다. 오늘의 쾌적함을 지키고, 내일의 자산가치를 높이는 관리가 우리의 기준입니다.</p>
+</div>
+</section>
+<section class="section" id="serviceSection">
+<div class="wrap">
+<div class="section-head"><div><div class="eyebrow reveal" data-t="t019">FOUR EXPERTISE</div><h2 class="reveal-title"><span class="line" style="--i:0"><span data-t="t020">네 가지 전문 관리 분야,</span></span><span class="line" style="--i:1"><span data-t="t021">하나의 책임으로.</span></span></h2></div><p class="reveal" data-t="t022">건물종합관리업 · 건물위생관리업 · 소독(방역)업 · 저수조 청소업을 연결해 시설의 안전과 위생, 운영 효율을 함께 관리합니다.</p></div>
+<div class="service-list">
+<article class="service-row reveal"><div class="service-no" data-t="t023">01</div><div><h3 data-t="t024">건물종합관리업</h3><p data-t="t025">시설·설비 점검, 미화, 보안, 민원 대응까지 운영 전반을 통합합니다.</p></div><div class="service-thumb"><img alt="현대적인 업무시설 외관" data-i="i001" src="/img/p02-f7b5e7f4bc.webp"/></div></article>
+<article class="service-row reveal"><div class="service-no" data-t="t026">02</div><div><h3 data-t="t027">건물위생관리업</h3><p data-t="t028">공용부와 주요 동선의 청결 기준을 체계화하고 매일 점검합니다.</p></div><div class="service-thumb"><img alt="깨끗하게 관리된 건물 외관" data-i="i002" src="/img/p03-2abd8d5859.webp"/></div></article>
+<article class="service-row reveal"><div class="service-no" data-t="t029">03</div><div><h3 data-t="t030">소독(방역)업</h3><p data-t="t031">공간별 위험요인을 분석해 정기 방역과 해충 방제를 수행합니다.</p></div><div class="service-thumb"><img alt="방역 관리 대상 건물" data-i="i003" src="/img/p04-0d5e03eb03.webp"/></div></article>
+<article class="service-row reveal"><div class="service-no" data-t="t032">04</div><div><h3 data-t="t033">저수조 청소업</h3><p data-t="t034">법정 기준과 작업 절차에 따라 저수조를 세척·소독·점검합니다.</p></div><div class="service-thumb"><img alt="저수조 청소 관리 대상 건물" data-i="i004" src="/img/p05-e59db250ca.webp"/></div></article>
+</div>
+</div>
+</section>
+<section class="section paper site-carousel">
+<div class="wrap"><div class="section-head"><div><div class="eyebrow reveal" data-t="t035">MANAGED SITES</div><h2 class="reveal-title"><span class="line" style="--i:0"><span data-t="t036">현장에서 증명하는</span></span><span class="line" style="--i:1"><span data-t="t037">건물관리의 기준.</span></span></h2></div><p class="reveal" data-t="t038">관리 중인 주요 현장을 가로로 넘겨 확인하세요. 모바일에서는 손가락으로 자연스럽게 스와이프할 수 있습니다.</p></div></div>
+<div class="site-track" id="homeSiteTrack"></div>
+<div class="carousel-controls"><button aria-label="이전 현장" data-t="t039" id="sitePrev">‹</button><button aria-label="다음 현장" data-t="t040" id="siteNext">›</button></div>
+</section>
+<section class="section green">
+<div class="wrap"><div class="section-head"><div><div class="eyebrow reveal" data-t="t041">WHY BMS</div><h2 class="reveal-title"><span class="line" style="--i:0"><span data-t="t042">관리의 결과는</span></span><span class="line" style="--i:1"><span data-t="t043">신뢰로 남습니다.</span></span></h2></div><p class="reveal" data-t="t044">현장 중심, 투명한 기록, 빠른 대응이라는 단순하고 분명한 원칙을 지킵니다.</p></div><div class="value-grid"><article class="value-card reveal"><small data-t="t045">01 · FIELD FIRST</small><h3 data-t="t046">답은 현장에 있습니다</h3><p data-t="t047">담당자가 현장을 직접 확인하고, 건물의 실제 상태를 기준으로 관리계획을 세웁니다.</p><span class="arrow" data-t="t048">↗</span></article><article class="value-card reveal"><small data-t="t049">02 · TRANSPARENT</small><h3 data-t="t050">기록하고 공유합니다</h3><p data-t="t051">점검 이력과 작업 결과를 투명하게 공유해 건물주와 입주민의 신뢰를 만듭니다.</p><span class="arrow" data-t="t052">↗</span></article><article class="value-card reveal"><small data-t="t053">03 · FAST RESPONSE</small><h3 data-t="t054">문제가 생기면 바로 움직입니다</h3><p data-t="t055">신속한 초동 대응과 협력 체계로 피해와 불편을 최소화합니다.</p><span class="arrow" data-t="t056">↗</span></article></div></div>
+</section>
+<section class="cta-section"><div class="wrap cta-row-big"><h2 class="reveal-title"><span class="line" style="--i:0"><span data-t="t057">우리 건물에 맞는 관리,</span></span><span class="line" style="--i:1"><span data-t="t058">무료 현장진단부터 시작하세요.</span></span></h2><a class="btn reveal" data-t="t059" data-view-link="support" href="#support">상담 신청하기 →</a></div></section>
+</div>
+<!-- SITES -->
+<div class="view" data-view="sites">
+<section class="page-hero"><img alt="관리 현장 건물 외관" data-i="i005" src="/img/p06-2299bb5c06.webp"/><div class="wrap inner"><div class="eyebrow" data-t="t060">MANAGED SITES</div><h1 class="reveal-title"><span class="line" style="--i:0"><span data-t="t061">부산과 경남의 건물을</span></span><span class="line" style="--i:1"><span data-t="t062">매일 돌보고 있습니다.</span></span></h1><p data-t="t063">상가·업무시설·주거시설 등 다양한 현장에서 시설과 위생의 기준을 지킵니다.</p></div></section>
+<section class="section"><div class="wrap"><div class="filter-bar" id="siteFilters"></div><div class="site-grid" id="siteGrid"></div><p class="photo-note" data-t="t064">현재 데모에는 사용 권한이 확인된 건물 대표 이미지를 적용했습니다. 실제 운영 전에는 각 관리현장에서 직접 촬영한 사진으로 교체하는 것을 권장하며, 카드의 이미지 경로만 바꾸면 쉽게 반영됩니다.</p></div></section>
+<section class="cta-section"><div class="wrap cta-row-big"><h2 data-t="t065">관리 품질을 높일<br/>새로운 파트너를 찾고 계신가요?</h2><a class="btn" data-t="t066" data-view-link="support" href="#support">무료 현장 실사 신청 →</a></div></section>
+</div>
+<!-- DISINFECTION -->
+<div class="view" data-view="disinfect">
+<section class="page-hero"><img alt="소독 방역 서비스 대상 시설" data-i="i006" src="/img/p04-0d5e03eb03.webp"/><div class="wrap inner"><div class="eyebrow" data-t="t067">DISINFECTION</div><h1 class="reveal-title"><span class="line" style="--i:0"><span data-t="t068">보이지 않는 위험까지</span></span><span class="line" style="--i:1"><span data-t="t069">깨끗하게 관리합니다.</span></span></h1><p data-t="t070">공간별 특성과 이용 인원을 고려한 정기 방역·해충 방제 프로그램으로 위생 리스크를 줄입니다.</p></div></section>
+<section class="section paper"><div class="wrap"><div class="section-head"><div><div class="eyebrow reveal" data-t="t071">SERVICE EXAMPLES</div><h2 class="reveal-title"><span class="line" style="--i:0"><span data-t="t072">소독(방역) 작업</span></span><span class="line" style="--i:1"><span data-t="t073">예시 이미지 10종.</span></span></h2></div><p class="reveal" data-t="t074">카툰 스타일의 예시 이미지를 기본 적용했습니다. 추후 실제 현장사진 10장으로 동일한 레이아웃에서 교체할 수 있습니다.</p></div><div class="gallery" id="disinfectGallery"></div><div class="process-grid"><div class="process-card reveal"><b data-t="t075">01. 현장 진단</b><p data-t="t076">해충 흔적, 오염 구간, 이용 동선을 확인합니다.</p></div><div class="process-card reveal"><b data-t="t077">02. 작업 설계</b><p data-t="t078">공간별 약제와 장비, 작업 범위를 정합니다.</p></div><div class="process-card reveal"><b data-t="t079">03. 안전 방역</b><p data-t="t080">표준 절차에 따라 작업하고 환기·안전을 점검합니다.</p></div><div class="process-card reveal"><b data-t="t081">04. 결과 보고</b><p data-t="t082">작업 내역과 재발 방지사항을 기록·공유합니다.</p></div></div></div></section>
+<section class="cta-section"><div class="wrap cta-row-big"><h2 data-t="t083">정기 방역부터 긴급 방제까지<br/>필요한 범위만 정확하게.</h2><a class="btn" data-t="t084" data-view-link="support" href="#support">방역 상담 신청 →</a></div></section>
+</div>
+<!-- TANK -->
+<div class="view" data-view="tank">
+<section class="page-hero"><img alt="저수조 청소 서비스 대상 건물" data-i="i007" src="/img/p05-e59db250ca.webp"/><div class="wrap inner"><div class="eyebrow" data-t="t085">WATER TANK CLEANING</div><h1 class="reveal-title"><span class="line" style="--i:0"><span data-t="t086">생활용수의 시작을</span></span><span class="line" style="--i:1"><span data-t="t087">더 깨끗하게.</span></span></h1><p data-t="t088">저수조 내부 세척과 소독, 설비 점검, 작업 전후 기록으로 안심할 수 있는 물 환경을 만듭니다.</p></div></section>
+<section class="section paper"><div class="wrap"><div class="section-head"><div><div class="eyebrow reveal" data-t="t089">WORK EXAMPLES</div><h2 class="reveal-title"><span class="line" style="--i:0"><span data-t="t090">저수조 청소 작업</span></span><span class="line" style="--i:1"><span data-t="t091">예시 이미지 10종.</span></span></h2></div><p class="reveal" data-t="t092">안전점검부터 작업 결과 보고까지 전 과정을 카툰 스타일로 구성했습니다. 실제 작업사진으로 손쉽게 교체할 수 있습니다.</p></div><div class="gallery" id="tankGallery"></div><div class="process-grid"><div class="process-card reveal"><b data-t="t093">01. 안전점검</b><p data-t="t094">출입, 환기, 전기, 작업 장비를 사전 점검합니다.</p></div><div class="process-card reveal"><b data-t="t095">02. 배수·세척</b><p data-t="t096">배수 후 침전물 제거와 벽면·바닥 세척을 진행합니다.</p></div><div class="process-card reveal"><b data-t="t097">03. 소독·검사</b><p data-t="t098">규정에 맞게 소독하고 설비·수질 상태를 확인합니다.</p></div><div class="process-card reveal"><b data-t="t099">04. 기록·보고</b><p data-t="t100">청소 전후 사진과 점검 결과를 정리해 전달합니다.</p></div></div></div></section>
+<section class="cta-section"><div class="wrap cta-row-big"><h2 data-t="t101">정기 청소 일정과 견적을<br/>한 번에 확인하세요.</h2><a class="btn" data-t="t102" data-view-link="support" href="#support">저수조 청소 문의 →</a></div></section>
+</div>
+<!-- SUPPORT -->
+<div class="view" data-view="support">
+<section class="page-hero"><img alt="고객 상담" data-i="i008" src="/img/p07-e83ea50d72.webp"/><div class="wrap inner"><div class="eyebrow" data-t="t103">CUSTOMER CENTER</div><h1 class="reveal-title"><span class="line" style="--i:0"><span data-t="t104">궁금한 점이 있으신가요?</span></span><span class="line" style="--i:1"><span data-t="t105">현장에서 답해 드리겠습니다.</span></span></h1><p data-t="t106">관리 상담, 견적 문의, 긴급 요청까지 아래 연락처 또는 문의 양식을 이용해 주세요.</p></div></section>
+<section class="section"><div class="wrap contact-grid"><aside class="contact-panel reveal"><h2 data-t="t107">Contact</h2><div class="contact-list"><div><small data-t="t108">대표전화</small><a data-c="tel" href="tel:15884514">1588-4514</a></div><div><small data-t="t109">담당자</small><a data-c="manager" href="tel:01085364690">010-8536-4690 · 이도훈 이사</a></div><div><small data-t="t110">이메일</small><a data-c="email" href="mailto:bms4477@naver.com">bms4477@naver.com</a></div><div><small data-t="t111">팩스</small><b data-c="fax">0503-8379-6147</b></div><div><small data-t="t112">주소</small><b data-c="address">부산광역시 수영구 연수로 376, 2층</b></div></div><div class="map-strip"><span data-t="t113">부산지사 위치를 지도에서 확인하세요.</span><a data-t="t114" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%98%81%EA%B5%AC%20%EC%97%B0%EC%88%98%EB%A1%9C%20376" rel="noopener" target="_blank">지도 보기 →</a></div></aside><form class="form-card reveal" id="contactForm"><h3 data-t="t115">온라인 문의</h3><div class="form-row"><div class="field"><label data-t="t116" for="name">성함 / 업체명</label><input id="name" name="name" placeholder="성함 또는 업체명" required=""/></div><div class="field"><label data-t="t117" for="phone">연락처</label><input id="phone" name="phone" placeholder="010-0000-0000" required=""/></div></div><div class="form-row"><div class="field"><label data-t="t130" for="email">이메일 (답변 받을 주소)</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="example@naver.com" required=""/></div><div class="field"><label data-t="t118" for="service">문의 분야</label><select id="service" name="service"><option>건물종합관리업</option><option>건물위생관리업</option><option>소독(방역)업</option><option>저수조 청소업</option><option>기타 문의</option></select></div></div><div class="field"><label data-t="t119" for="address">현장 주소</label><input id="address" name="address" placeholder="관리 또는 작업이 필요한 주소"/></div><div class="field"><label data-t="t120" for="message">문의 내용</label><textarea id="message" name="message" placeholder="건물 규모, 희망 서비스, 상담 가능 시간 등을 적어주세요." required=""></textarea></div><input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true"/><button class="btn btn-primary" data-t="t121" type="submit">문의 보내기 →</button><p class="form-status" id="formStatus" role="status" aria-live="polite"></p></form></div></section>
+</div>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><b data-t="t122">비엠에스코리아 부산지사</b><p data-t="t123">건물종합관리업 · 건물위생관리업 · 소독(방역)업 · 저수조 청소업<br/>부산광역시 수영구 연수로 376, 2층</p></div><div class="footer-links"><div><a data-t="t124" data-view-link="about" href="#about">부산지사 소개</a><a data-t="t125" data-view-link="sites" href="#sites">관리 현장</a></div><div><a data-t="t126" data-view-link="disinfect" href="#disinfect">소독(방역)</a><a data-t="t127" data-view-link="tank" href="#tank">저수조 청소</a></div><div><a data-c="tel" href="tel:15884514">1588-4514</a><a data-c="email" href="mailto:bms4477@naver.com">bms4477@naver.com</a></div></div></div><div class="copyright"><span data-t="t128">© BMS KOREA BUSAN. All rights reserved.</span><span data-t="t129">대표 건물 이미지: Pexels · 실제 현장사진으로 교체 권장</span><a href="#admin" id="adminEntry">관리자</a></div></div></footer>
+<script>
+/* ===== BMS 편집 레이어 (자동 생성) ===== */
+const BMS_BUILD = "2026-08-28-8";
+window.BMS_BUILD = BMS_BUILD;
+const BC = window.BMS_CONTENT || {};
+window.BMS_TEXT_DEFAULT = {}; window.BMS_IMG_DEFAULT = {}; window.BMS_CONTACT_DEFAULT = {};
+function bmsApplyContact(c){
+  document.querySelectorAll('[data-c]').forEach(el=>{
+    const k = el.dataset.c; if(c[k]==null || c[k]==='') return;
+    el.textContent = c[k];
+    const h = el.getAttribute('href'); if(!h) return;
+    if(h.startsWith('tel:')) el.setAttribute('href','tel:'+c[k].replace(/[^0-9+]/g,''));
+    else if(h.startsWith('mailto:')) el.setAttribute('href','mailto:'+c[k].trim());
+  });
+}
+window.bmsApplyContact = bmsApplyContact;
+document.querySelectorAll('[data-t]').forEach(el=>{
+  const k = el.dataset.t; window.BMS_TEXT_DEFAULT[k] = el.innerHTML;
+  if(BC.text && BC.text[k]!=null) el.innerHTML = BC.text[k];
+});
+document.querySelectorAll('img[data-i]').forEach(el=>{
+  const k = el.dataset.i; window.BMS_IMG_DEFAULT[k] = el.getAttribute('src');
+  if(BC.images && BC.images[k]) el.setAttribute('src', BC.images[k]);
+});
+document.querySelectorAll('[data-c]').forEach(el=>{
+  const k = el.dataset.c;
+  if(window.BMS_CONTACT_DEFAULT[k]==null) window.BMS_CONTACT_DEFAULT[k] = el.textContent.trim();
+});
+if(BC.contact) bmsApplyContact(BC.contact);
+if(BC.meta){
+  if(BC.meta.title) document.title = BC.meta.title;
+  const md = document.querySelector('meta[name="description"]');
+  if(md && BC.meta.desc) md.setAttribute('content', BC.meta.desc);
+  const og1 = document.getElementById('ogTitle'), og2 = document.getElementById('ogDesc');
+  const tw1 = document.getElementById('twTitle'), tw2 = document.getElementById('twDesc');
+  if(BC.meta.title){ if(og1) og1.setAttribute('content', BC.meta.title); if(tw1) tw1.setAttribute('content', BC.meta.title); }
+  if(BC.meta.desc){ if(og2) og2.setAttribute('content', BC.meta.desc); if(tw2) tw2.setAttribute('content', BC.meta.desc); }
+}
 
-  <!-- 로그인 화면 -->
-  <div id="loginView" class="login-wrap">
-    <form id="loginForm" class="login-box">
-      <div class="login-brand-row">
-        <img class="login-logo" src="/assets/logo-mark.png" alt="BMS 로고" />
-        <div class="login-brand-text">
-          <h1>비엠에스코리아 부산지사</h1>
-          <p class="login-app-name">작업내역/업무일지</p>
-        </div>
-      </div>
-      <p class="login-sub">비밀번호를 입력하고 접속하세요</p>
-      <input id="loginPassword" type="password" placeholder="비밀번호" autocomplete="current-password" required />
-      <button type="submit">로그인</button>
-      <p id="loginError" class="error-msg"></p>
-    </form>
-  </div>
+const SITES_D=[{"name": "암산빌딩", "address": "부산광역시 해운대구 중동1로 44-2", "category": "건물종합관리업", "image": "/img/p04-0d5e03eb03.webp"}, {"name": "예담빌딩", "address": "부산광역시 해운대구 중동1로 39", "category": "건물위생관리업", "image": "/img/p08-f37581cc52.webp"}, {"name": "광안샤인빌딩", "address": "부산광역시 수영구 광안해변로 239", "category": "소독(방역)업", "image": "/img/p03-2abd8d5859.webp"}, {"name": "덕천포레나 1차 상가", "address": "부산광역시 북구 만덕대로 81마", "category": "저수조 청소업", "image": "/img/p07-e83ea50d72.webp"}, {"name": "덕천포레나 2차 상가", "address": "부산광역시 북구 만덕대로 101 포레나 부산덕천2차", "category": "건물종합관리업", "image": "/img/p06-2299bb5c06.webp"}, {"name": "리버파크반도유보라 상가", "address": "부산광역시 북구 백양대로 1136 리버파크 반도유보라아파트", "category": "건물위생관리업", "image": "/img/p02-f7b5e7f4bc.webp"}, {"name": "e편한세상오션테라스 상가", "address": "부산광역시 수영구 광안해변로326번길 10", "category": "소독(방역)업", "image": "/img/p05-e59db250ca.webp"}, {"name": "큐엠시네마타워", "address": "경상남도 양산시 백호로 68", "category": "저수조 청소업", "image": "/img/p09-8c3d3295f7.webp"}, {"name": "베스아이하늘", "address": "부산광역시 사상구 주례로 22", "category": "건물종합관리업", "image": "/img/p10-eaa54b52c1.webp"}, {"name": "범일골드빌", "address": "부산광역시 동구 범곡로9번길 6", "category": "건물위생관리업", "image": "/img/p04-0d5e03eb03.webp"}, {"name": "창원 비룡벨로스텔라", "address": "경상남도 창원시 의창구 동읍 의창대로 905", "category": "소독(방역)업", "image": "/img/p08-f37581cc52.webp"}, {"name": "괘법 포르투나", "address": "부산광역시 사상구 사상로224번길 16", "category": "저수조 청소업", "image": "/img/p03-2abd8d5859.webp"}, {"name": "사상역 경보센트리안 1차", "address": "부산광역시 사상구 사상로223번길 24", "category": "건물종합관리업", "image": "/img/p07-e83ea50d72.webp"}, {"name": "충렬지음", "address": "부산광역시 동래구 충렬대로 370 충렬지음주상복합", "category": "건물위생관리업", "image": "/img/p06-2299bb5c06.webp"}, {"name": "디오", "address": "부산광역시 해운대구 센텀서로 66", "category": "소독(방역)업", "image": "/img/p02-f7b5e7f4bc.webp"}, {"name": "메디플러스", "address": "부산광역시 수영구 과정로41번길 20 메디플러스", "category": "저수조 청소업", "image": "/img/p05-e59db250ca.webp"}, {"name": "태화빌딩", "address": "주소 확인 예정", "category": "건물종합관리업", "image": "/img/p09-8c3d3295f7.webp"}, {"name": "동춘빌딩", "address": "부산광역시 해운대구 중동1로 4", "category": "건물위생관리업", "image": "/img/p10-eaa54b52c1.webp"}, {"name": "지산오차드힐", "address": "부산광역시 부산진구 동평로 263", "category": "소독(방역)업", "image": "/img/p04-0d5e03eb03.webp"}, {"name": "어반펠리체", "address": "부산광역시 북구 낙동대로 1766번길 17", "category": "저수조 청소업", "image": "/img/p08-f37581cc52.webp"}, {"name": "남문시장", "address": "부산광역시 동구 범일로65번길 8", "category": "건물종합관리업", "image": "/img/p03-2abd8d5859.webp"}];
+const heroData_D=[
+ {image:'/img/p07-e83ea50d72.webp',kicker:'BUILDING MANAGEMENT SERVICES',lines:['건물의 가치를 지키는','가장 확실한 관리 파트너.'],copy:'부산과 경남의 건물을 더 안전하고 쾌적하게. 현장에서 답을 만드는 비엠에스코리아 부산지사입니다.'},
+ {image:'/img/p02-f7b5e7f4bc.webp',kicker:'01 · TOTAL BUILDING CARE',lines:['운영의 빈틈을 줄이는','건물종합관리업.'],copy:'시설·설비·미화·보안·민원 대응을 하나의 관리 기준으로 연결합니다.'},
+ {image:'/img/p03-2abd8d5859.webp',kicker:'02 · HYGIENE MANAGEMENT',lines:['매일 체감되는 청결,','건물위생관리업.'],copy:'공용부와 주요 동선의 위생 수준을 꾸준히 유지하고 기록합니다.'},
+ {image:'/img/p04-0d5e03eb03.webp',kicker:'03 · DISINFECTION',lines:['보이지 않는 위험까지','소독(방역)업.'],copy:'공간별 위험요인을 분석해 정기 방역과 해충 방제를 수행합니다.'},
+ {image:'/img/p05-e59db250ca.webp',kicker:'04 · WATER TANK CLEANING',lines:['생활용수의 시작을','깨끗하게, 저수조 청소업.'],copy:'세척·소독·점검·보고까지 표준 절차로 안심할 수 있는 물 환경을 만듭니다.'}
+];
+const disinfectCaps_D=['공용부 정기 방역','해충 방제','출입구 소독','엘리베이터 방역','기계실 방역','주차장 방역','옥상·외부 방역','민원 대응 방역','소독제 안전관리','방역 리포트 작성'];
+const tankCaps_D=['작업 전 안전점검','저수조 배수','내부 고압세척','침전물 제거','벽면 브러싱','저수조 소독','배관·밸브 점검','수질 검사','청소 전후 촬영','이력 보고서 작성'];
 
-  <!-- 메인 화면 -->
-  <div id="appView" class="app-wrap hidden">
-    <header class="app-header">
-      <div class="brand">
-        <img class="brand-logo" src="/assets/logo-mark.png" alt="BMS 로고" />
-        <div class="brand-text">
-          <div class="brand-company">비엠에스코리아 부산지사</div>
-          <div class="brand-app">작업내역/업무일지</div>
-        </div>
-      </div>
-      <div class="header-actions">
-        <span id="lastSync" class="last-sync"></span>
-        <button id="siteManageBtn" class="btn btn-ghost">현장 관리</button>
-        <button id="logoutBtn" class="btn btn-ghost">로그아웃</button>
-      </div>
-    </header>
+const capsToItems = a => a.map(x => typeof x === 'string' ? {caption:x, image:''} : x);
+const disinfect_D = capsToItems(disinfectCaps_D), tank_D = capsToItems(tankCaps_D);
+const okArr = a => Array.isArray(a) && a.length > 0;
+const bySiteName = (a,b) => (a.name||'').localeCompare(b.name||'', 'ko');
+/* 현장 순서 = 관리자 화면 '관리 현장' 목록 순서 (첫 화면 슬라이드 왼쪽→오른쪽). 관리 현장 페이지는 가나다순 */
+const SITES        = (okArr(BC.sites)     ? BC.sites     : SITES_D).slice();
+const heroData     = okArr(BC.hero)      ? BC.hero      : heroData_D;
+const disinfectAll = okArr(BC.disinfect) ? BC.disinfect : disinfect_D;
+const tankAll      = okArr(BC.tank)      ? BC.tank      : tank_D;
+const disinfectCaps = disinfectAll.map(x => x.caption);
+const tankCaps      = tankAll.map(x => x.caption);
+window.BMS_DEFAULTS = {sites:SITES_D, hero:heroData_D, disinfect:disinfect_D, tank:tank_D};
+window.BMS_LIVE     = {sites:SITES, hero:heroData, disinfect:disinfectAll, tank:tankAll};
 
-    <nav class="tab-bar">
-      <button class="tab-btn tab-active" data-tab="작업내역">작업 내역</button>
-      <button class="tab-btn" data-tab="소독">소독</button>
-      <button class="tab-btn" data-tab="저수조청소">저수조 청소</button>
-      <button class="tab-btn" data-tab="history">작업 히스토리</button>
-      <button class="tab-btn" data-tab="journal">시설 업무일지</button>
-      <button class="tab-btn" data-tab="overview">작업 내역 및 시설 업무일지 조회</button>
-      <button class="tab-btn" data-tab="workMemos">업무 메모</button>
-      <button class="tab-btn" data-tab="complaints">민원 일지</button>
-      <button class="tab-btn" data-tab="accounting">경리 업무일지</button>
-      <button class="tab-btn" data-tab="accountingOverview">경리 업무일지 조회</button>
-      <button class="tab-btn" data-tab="followup">후속 작업</button>
-      <button class="tab-btn" data-tab="siteAccounts">현장별 계좌번호 정리</button>
-      <button class="tab-btn" data-tab="siteSchedules">현장별 1년 스케줄표</button>
-      <button class="tab-btn" data-tab="siteRules">관리규약</button>
-    </nav>
+function heroSlide(d,i){return `<article class="hero-slide ${i===0?'active':''}" data-index="${i}"><img data-gal="hero:${i}" src="${d.image}" alt="${d.lines.join(' ')}"><div class="hero-content"><div class="hero-kicker">${d.kicker}</div><h1 class="hero-title">${d.lines.map((l,j)=>`<span class="line"><span style="--i:${j}">${l}</span></span>`).join('')}</h1><p class="hero-copy">${d.copy}</p><div class="hero-actions"><a class="btn btn-primary" href="#support" data-view-link="support">무료 상담 신청</a><a class="btn btn-ghost" href="#sites" data-view-link="sites">관리 현장 보기</a></div></div></article>`}
+document.getElementById('heroSlides').innerHTML=heroData.map(heroSlide).join('');
+let heroIndex=0,heroTimer;
+const slides=[...document.querySelectorAll('.hero-slide')];
+function setHero(next){slides[heroIndex].classList.remove('active');heroIndex=(next+slides.length)%slides.length;void slides[heroIndex].offsetWidth;slides[heroIndex].classList.add('active');document.getElementById('heroCurrent').textContent=String(heroIndex+1).padStart(2,'0');document.getElementById('heroProgress').style.width=((heroIndex+1)/slides.length*100)+'%';restartHero()}
+function restartHero(){clearInterval(heroTimer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)heroTimer=setInterval(()=>setHero(heroIndex+1),6500)}
+document.getElementById('heroPrev').onclick=()=>setHero(heroIndex-1);document.getElementById('heroNext').onclick=()=>setHero(heroIndex+1);document.getElementById('heroTotal').textContent=String(slides.length).padStart(2,'0');restartHero();
+let touchX=0;document.getElementById('hero').addEventListener('touchstart',e=>touchX=e.changedTouches[0].clientX,{passive:true});document.getElementById('hero').addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>45)setHero(heroIndex+(dx<0?1:-1))},{passive:true});
 
-    <div id="listSection">
+function siteCard(s){return `<article class="site-card reveal"><div class="site-image"><img data-gal="site:${SITES.indexOf(s)}" src="${s.image}" alt="${s.name} 대표 이미지"><span class="site-badge">${s.category}</span></div><div class="site-body"><h3>${s.name}</h3><p>${s.address}</p></div></article>`}
+document.getElementById('homeSiteTrack').innerHTML=SITES.map(siteCard).join('');
+const track=document.getElementById('homeSiteTrack');document.getElementById('sitePrev').onclick=()=>track.scrollBy({left:-420,behavior:'smooth'});document.getElementById('siteNext').onclick=()=>track.scrollBy({left:420,behavior:'smooth'});
+/* PC에서 마우스로 잡고 끌어서 넘기기 (모바일은 원래대로 손가락 스와이프) */
+(function(){let down=false,moved=false,sx=0,sl=0;
+track.addEventListener('dragstart',e=>e.preventDefault());
+track.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0||track.classList.contains('ad-reorder'))return;down=true;moved=false;sx=e.clientX;sl=track.scrollLeft;});
+window.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(!moved&&Math.abs(dx)>5){moved=true;track.style.scrollSnapType='none';track.style.cursor='grabbing';track.style.userSelect='none';}if(moved){track.scrollLeft=sl-dx;e.preventDefault();}});
+window.addEventListener('pointerup',()=>{if(!down)return;down=false;track.style.cursor='';track.style.userSelect='';if(moved){const x=track.scrollLeft;track.style.scrollSnapType='';track.scrollLeft=x;}});
+track.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+track.style.cursor='grab';})();
 
-    <section class="summary-cards">
-      <div class="card">
-        <div class="card-value" id="sumTotal">0</div>
-        <div class="card-label">전체 건수</div>
-      </div>
-      <div class="card card-warn">
-        <div class="card-value" id="sumUnbilled">0</div>
-        <div class="card-label">품의 대기</div>
-      </div>
-      <div class="card card-warn">
-        <div class="card-value" id="sumUnpaid">0</div>
-        <div class="card-label">입금 대기</div>
-      </div>
-      <div class="card card-good">
-        <div class="card-value" id="sumPaidCost">0원</div>
-        <div class="card-label">입금 완료 합계</div>
-      </div>
-    </section>
+function mapLinks(s){const q=encodeURIComponent((s.address==='주소 확인 예정'?'':s.address+' ')+s.name);return `<div class="map-actions"><a target="_blank" rel="noopener" href="https://map.naver.com/p/search/${q}">네이버지도</a><a target="_blank" rel="noopener" href="https://map.kakao.com/link/search/${q}">카카오맵</a></div>`}
+function gridCard(s){return `<article class="grid-card reveal" data-category="${s.category}"><div class="grid-photo"><img data-gal="site:${SITES.indexOf(s)}" loading="lazy" src="${s.image}" alt="${s.name} 대표 이미지"><span class="tag">${s.category}</span></div><div class="grid-info"><h3>${s.name}</h3><address>${s.address}</address>${mapLinks(s)}</div></article>`}
+const grid=document.getElementById('siteGrid');grid.innerHTML=SITES.slice().sort(bySiteName).map(gridCard).join('');
 
-    <section class="toolbar">
-      <div class="filters">
-        <select id="filterSite">
-          <option value="">전체 현장</option>
-        </select>
-        <select id="filterMonth">
-          <option value="">전체 기간</option>
-        </select>
-        <button id="filterResetBtn" class="btn btn-ghost">초기화</button>
-      </div>
-      <button id="addRecordBtn" class="btn btn-primary">+ 새 내역 추가</button>
-    </section>
+(function(){
+  const bar=document.getElementById('siteFilters');
+  const cats=[...new Set(SITES.map(s=>s.category).filter(Boolean))];
+  bar.innerHTML='<button class="filter-btn active" data-filter="all">전체</button>'+
+    cats.map(c=>`<button class="filter-btn" data-filter="${c}">${c}</button>`).join('');
+})();
+document.getElementById('siteFilters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;document.querySelectorAll('.filter-btn').forEach(x=>x.classList.toggle('active',x===b));const f=b.dataset.filter;grid.querySelectorAll('.grid-card').forEach(c=>{c.style.display=f==='all'||c.dataset.category===f?'':'none'})});
 
-    <!-- 새 내역 추가 폼 -->
-    <section id="addForm" class="add-form hidden">
-      <div class="add-form-grid">
-        <select id="newSite" required>
-          <option value="">현장 선택</option>
-        </select>
-        <label class="field-label">작업 날짜
-          <input id="newWorkDate" type="date" required />
-        </label>
-        <input id="newContent" type="text" placeholder="내용 입력" />
-        <input id="newCost" type="number" placeholder="비용 입력 (원)" min="0" />
-        <div class="toggle-chip-pair">
-          <label class="toggle-chip toggle-chip-static">
-            <input id="newBilled" type="checkbox" />
-            <span class="toggle-chip-face"><span class="toggle-chip-box"></span>품의 올림</span>
-          </label>
-          <label class="toggle-chip toggle-chip-static">
-            <input id="newPaid" type="checkbox" />
-            <span class="toggle-chip-face"><span class="toggle-chip-box"></span>입금됨</span>
-          </label>
-        </div>
-        <label class="field-label">입금일
-          <input id="newPaidDate" type="date" />
-        </label>
-        <label class="field-label">입금 통장
-          <select id="newBankAccount">
-            <option value="">통장 선택</option>
-          </select>
-        </label>
-      </div>
-      <div class="add-form-actions">
-        <button id="saveNewBtn" class="btn btn-primary">저장</button>
-        <button id="cancelNewBtn" class="btn btn-ghost">취소</button>
-      </div>
-      <p id="addError" class="error-msg"></p>
-    </section>
 
-    <section class="table-wrap">
-      <table id="recordsTable">
-        <thead>
-          <tr>
-            <th class="col-site sortable" data-sort="site_name">현장명<span class="sort-arrow"></span></th>
-            <th class="col-date sortable" data-sort="work_date">작업일<span class="sort-arrow"></span></th>
-            <th class="col-content">내용</th>
-            <th class="col-cost">비용</th>
-            <th class="col-check">품의</th>
-            <th class="col-check">입금</th>
-            <th class="col-date">입금일</th>
-            <th class="col-bank">입금 통장</th>
-            <th class="col-manage">관리</th>
-          </tr>
-        </thead>
-        <tbody id="recordsBody">
-        </tbody>
-      </table>
-      <p id="emptyMsg" class="empty-msg hidden">등록된 내역이 없습니다.</p>
-    </section>
+function person(x=110,y=100,shirt='#183a8f',pose=0){const arm=pose%2?`<path d="M112 123 Q146 112 158 82" stroke="#f1c5a5" stroke-width="13" stroke-linecap="round"/>`:`<path d="M108 124 Q78 120 64 92" stroke="#f1c5a5" stroke-width="13" stroke-linecap="round"/>`;return `<g><circle cx="${x}" cy="${y-35}" r="20" fill="#f1c5a5"/><path d="M${x-20} ${y-39}q20-24 40 0v-12q-20-15-40 0z" fill="#d5a658"/><rect x="${x-28}" y="${y-14}" width="56" height="68" rx="19" fill="${shirt}"/>${arm}<rect x="${x-22}" y="${y+48}" width="18" height="48" rx="9" fill="#3b4a45"/><rect x="${x+4}" y="${y+48}" width="18" height="48" rx="9" fill="#3b4a45"/></g>`}
+function sceneIcon(type,i){const g='#183a8f',gold='#d5a658',blue='#65a9bd',red='#d36d5d';if(type==='disinfect'){
+ const scenes=[
+ `<path d="M180 88h55v80h-55z" fill="#fff" stroke="${g}" stroke-width="5"/><path d="M192 105h30M192 125h30M192 145h30" stroke="${blue}" stroke-width="6"/><path d="M152 82q25 12 35 42" stroke="${gold}" stroke-width="5" stroke-dasharray="5 8"/>`,
+ `<ellipse cx="208" cy="123" rx="28" ry="22" fill="${red}"/><path d="M184 106l-15-14m15 45l-18 12m70-43l15-14m-15 45l18 12M200 100l-8-18m25 19l9-19" stroke="${g}" stroke-width="5" stroke-linecap="round"/><path d="M185 167l18 18 38-44" fill="none" stroke="${g}" stroke-width="9"/>`,
+ `<rect x="174" y="65" width="70" height="120" rx="5" fill="#fff" stroke="${g}" stroke-width="5"/><circle cx="230" cy="125" r="4" fill="${gold}"/><path d="M155 92q32 5 54 27" stroke="${blue}" stroke-width="6" stroke-dasharray="4 8"/>`,
+ `<rect x="173" y="65" width="72" height="122" rx="8" fill="#dfe8e3" stroke="${g}" stroke-width="5"/><path d="M209 68v116" stroke="${g}" stroke-width="4"/><circle cx="233" cy="127" r="5" fill="${gold}"/><path d="M155 106l24 12" stroke="${blue}" stroke-width="7" stroke-linecap="round"/>`,
+ `<circle cx="208" cy="125" r="55" fill="#e7ece8" stroke="${g}" stroke-width="5"/><path d="M208 80v90M163 125h90M176 93l64 64M240 93l-64 64" stroke="${g}" stroke-width="7"/><circle cx="208" cy="125" r="13" fill="${gold}"/>`,
+ `<path d="M165 170h90l-15-72h-60z" fill="#c9d0ce" stroke="${g}" stroke-width="5"/><path d="M178 150h64M185 122h50" stroke="#fff" stroke-width="5"/><circle cx="181" cy="174" r="8" fill="${g}"/><circle cx="239" cy="174" r="8" fill="${g}"/>`,
+ `<path d="M165 155l43-62 45 62z" fill="#d9e4df" stroke="${g}" stroke-width="5"/><path d="M160 155h98" stroke="${g}" stroke-width="7"/><circle cx="210" cy="87" r="14" fill="${gold}"/><path d="M149 80q28 9 48 32" stroke="${blue}" stroke-width="6" stroke-dasharray="4 8"/>`,
+ `<path d="M177 85h65v88h-65z" fill="#fff" stroke="${g}" stroke-width="5"/><path d="M192 108h34M192 126h34M192 144h24" stroke="${g}" stroke-width="5"/><circle cx="245" cy="82" r="19" fill="${red}"/><path d="M245 71v14m0 8v2" stroke="#fff" stroke-width="5"/>`,
+ `<rect x="177" y="82" width="62" height="88" rx="10" fill="#fff" stroke="${g}" stroke-width="5"/><path d="M193 82V67h30v15" stroke="${g}" stroke-width="5"/><path d="M190 112h36M190 133h36" stroke="${blue}" stroke-width="6"/><path d="M205 112v-15h12v15" fill="${gold}"/>`,
+ `<rect x="174" y="72" width="72" height="103" rx="8" fill="#fff" stroke="${g}" stroke-width="5"/><path d="M191 101h38M191 122h38M191 143h25" stroke="${g}" stroke-width="5"/><path d="M220 153l12 12 25-31" fill="none" stroke="${gold}" stroke-width="7"/>`
+ ];return scenes[i];}
+ const scenes=[
+ `<path d="M178 79h65v96h-65z" fill="#d8e5e3" stroke="${g}" stroke-width="5"/><path d="M189 101h43M189 125h43M189 149h43" stroke="${blue}" stroke-width="5"/><path d="M205 72l8-16m10 19l17-13" stroke="${gold}" stroke-width="6"/>`,
+ `<path d="M177 75h65v105h-65z" fill="#b8d9df" stroke="${g}" stroke-width="5"/><path d="M182 110q27 18 55 0M182 143q27 18 55 0" fill="none" stroke="#fff" stroke-width="5"/><path d="M209 68v112" stroke="${g}" stroke-width="4"/>`,
+ `<rect x="175" y="78" width="70" height="100" rx="5" fill="#d9e6e4" stroke="${g}" stroke-width="5"/><path d="M152 88q42 13 65 45" stroke="${blue}" stroke-width="8" stroke-linecap="round"/><path d="M203 130q16-25 37-39" stroke="#fff" stroke-width="5"/>`,
+ `<path d="M174 150q35 20 70 0v27h-70z" fill="#92785d"/><path d="M177 80h65v98h-65z" fill="none" stroke="${g}" stroke-width="5"/><path d="M191 155l10 8m20-5l12-7" stroke="#604b38" stroke-width="6"/>`,
+ `<rect x="174" y="77" width="70" height="101" rx="5" fill="#e1ece8" stroke="${g}" stroke-width="5"/><path d="M238 88q-28 24-43 70" stroke="${gold}" stroke-width="11" stroke-linecap="round"/><path d="M191 93l39 64" stroke="#fff" stroke-width="5"/>`,
+ `<rect x="176" y="78" width="68" height="100" rx="5" fill="#c9e0df" stroke="${g}" stroke-width="5"/><path d="M151 98q40 6 66 37" stroke="${blue}" stroke-width="7" stroke-dasharray="5 8"/><path d="M191 107h36M191 129h36M191 151h36" stroke="#fff" stroke-width="5"/>`,
+ `<path d="M165 123h89" stroke="${g}" stroke-width="13"/><circle cx="193" cy="123" r="23" fill="#fff" stroke="${g}" stroke-width="6"/><circle cx="193" cy="123" r="8" fill="${gold}"/><path d="M193 100v-21m0 67v20" stroke="${g}" stroke-width="6"/>`,
+ `<path d="M190 77h40v75a20 20 0 01-40 0z" fill="#fff" stroke="${g}" stroke-width="5"/><path d="M195 126h30v26a15 15 0 01-30 0z" fill="${blue}"/><path d="M184 179h52" stroke="${g}" stroke-width="5"/>`,
+ `<rect x="176" y="77" width="70" height="101" rx="5" fill="#dbe8e4" stroke="${g}" stroke-width="5"/><circle cx="192" cy="105" r="13" fill="#fff" stroke="${g}" stroke-width="4"/><circle cx="228" cy="150" r="13" fill="#fff" stroke="${g}" stroke-width="4"/><path d="M186 124l47 0" stroke="${gold}" stroke-width="4" stroke-dasharray="5 5"/>`,
+ `<rect x="174" y="72" width="72" height="103" rx="8" fill="#fff" stroke="${g}" stroke-width="5"/><path d="M191 101h38M191 122h38M191 143h25" stroke="${g}" stroke-width="5"/><path d="M220 153l12 12 25-31" fill="none" stroke="${gold}" stroke-width="7"/>`
+ ];return scenes[i];}
+function cartoon(type,i){const bg=['#edf1fb','#f0f2fb','#e7eef9','#f6eee0','#edf0f8'][i%5];return `<svg viewBox="0 0 300 240" role="img" aria-label="${type==='disinfect'?disinfectCaps[i]:tankCaps[i]}"><rect width="300" height="240" rx="24" fill="${bg}"/><circle cx="44" cy="43" r="23" fill="#d5a658" opacity=".28"/><circle cx="267" cy="203" r="34" fill="#5878c7" opacity=".14"/><path d="M20 205h260" stroke="#183a8f" stroke-width="4" opacity=".22"/>${person(95,100,type==='disinfect'?'#183a8f':'#5878c7',i)}${sceneIcon(type,i)}</svg>`}
+function fillGallery(id,type,items){document.getElementById(id).innerHTML=items.map((it,i)=>`<article class="art-card reveal"><div class="art-wrap">${it.image?`<img data-gal="${type}:${i}" src="${it.image}" alt="${it.caption}">`:cartoon(type,i)}</div><div class="art-caption">${String(i+1).padStart(2,'0')} · ${it.caption}</div></article>`).join('')}
+fillGallery('disinfectGallery','disinfect',disinfectAll);fillGallery('tankGallery','tank',tankAll);
 
-    </div>
-    <!-- /listSection -->
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');observer.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6%'});
+function observe(){document.querySelectorAll('.reveal,.reveal-title').forEach(el=>{if(!el.classList.contains('in'))observer.observe(el)})}observe();
+function openView(name){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.dataset.view===name));document.querySelectorAll('[data-view-link]').forEach(a=>a.classList.toggle('active',a.dataset.viewLink===name));document.body.classList.remove('menu-open');window.scrollTo({top:0,behavior:'instant'});setTimeout(observe,60)}
+function route(){const name=location.hash.replace('#','')||'about';openView(document.querySelector(`.view[data-view="${name}"]`)?name:'about')}
+window.addEventListener('hashchange',route);document.addEventListener('click',e=>{const a=e.target.closest('[data-view-link]');if(!a)return;const v=a.dataset.viewLink;if(location.hash==='#'+v){e.preventDefault();openView(v)}});route();
+const menuBtn=document.getElementById('menuBtn'),menuVeil=document.getElementById('menuVeil'),drawerClose=document.getElementById('drawerClose');menuBtn.onclick=()=>document.body.classList.add('menu-open');menuVeil.onclick=drawerClose.onclick=()=>document.body.classList.remove('menu-open');
+window.addEventListener('scroll',()=>document.getElementById('header').classList.toggle('scrolled',scrollY>10),{passive:true});
+document.getElementById('contactForm').addEventListener('submit',async e=>{e.preventDefault();const form=e.target,f=new FormData(form),st=document.getElementById('formStatus'),btn=form.querySelector('button[type=submit]');
+if(f.get('botcheck'))return;
+const g=k=>String(f.get(k)||'').trim();
+const subject=`[BMS 부산지사 문의] ${g('service')} / ${g('name')}`;
+const text=`성함/업체명: ${g('name')}\n연락처: ${g('phone')}\n이메일: ${g('email')}\n문의분야: ${g('service')}\n현장주소: ${g('address')}\n\n문의내용:\n${g('message')}`;
+const __to=(window.BMS_CONTENT&&BMS_CONTENT.contact&&BMS_CONTENT.contact.email)||'bms4477@naver.com';
+const key=(window.BMS_CONTENT&&BMS_CONTENT.meta&&BMS_CONTENT.meta.formKey||'').trim();
+const say=(m,c)=>{st.textContent=m;st.className='form-status '+(c||'')};
+if(!key){location.href=`mailto:${__to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;return}
+btn.disabled=true;say('문의를 보내는 중입니다…');
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:key,subject,from_name:'BMS 부산지사 홈페이지',replyto:g('email'),email:g('email'),'성함/업체명':g('name'),'연락처':g('phone'),'문의분야':g('service'),'현장주소':g('address'),'문의내용':g('message')})});
+const d=await r.json().catch(()=>({}));
+if(r.ok&&d.success){form.reset();say('문의가 접수되었습니다. 입력하신 이메일 또는 연락처로 빠르게 답변드리겠습니다.','ok')}
+else throw new Error(d.message||r.status)}
+catch(err){say('전송에 실패했습니다. 잠시 후 다시 시도하시거나 1588-4514로 전화 주세요.','err')}
+finally{btn.disabled=false}});
+</script>
+<script>
+/* ==========================================================================
+   BMS 부산지사 홈페이지 — 관리자 편집 기능
+   수정할 필요가 거의 없는 파일입니다. 내용 수정은 홈페이지 화면에서 하세요.
+   ========================================================================== */
+(function () {
+  "use strict";
+  try {
 
-    <!-- 히스토리 화면: 작업 내역/소독/저수조 청소 내역을 구분 태그와 함께 한 목록에서 통합 조회
-         (월별/연도별 그룹 + 입금 완료 항목은 각 그룹 안에서 아래로 정렬) -->
-    <div id="historyView" class="hidden">
+  var C = JSON.parse(JSON.stringify(window.BMS_CONTENT || {}));
+  var LIVE = window.BMS_LIVE || {};
+  var DEF = window.BMS_DEFAULTS || {};
+  var dirty = 0, mode = null, adminOn = false;
 
-      <section class="summary-cards">
-        <div class="card">
-          <div class="card-value" id="histSumTotal">0</div>
-          <div class="card-label">전체 건수</div>
-        </div>
-        <div class="card card-warn">
-          <div class="card-value" id="histSumUnbilled">0</div>
-          <div class="card-label">품의 대기</div>
-        </div>
-        <div class="card card-warn">
-          <div class="card-value" id="histSumUnpaid">0</div>
-          <div class="card-label">입금 대기</div>
-        </div>
-        <div class="card card-good">
-          <div class="card-value" id="histSumPaidCost">0원</div>
-          <div class="card-label">입금 완료 합계</div>
-        </div>
-      </section>
+  C.text = C.text || {};
+  C.images = C.images || {};
+  C.contact = C.contact || {};
+  C.meta = C.meta || {};
+  C.sites = C.sites || clone(LIVE.sites || []);
+  C.hero = C.hero || clone(LIVE.hero || []);
+  C.disinfect = C.disinfect || clone(LIVE.disinfect || []);
+  C.tank = C.tank || clone(LIVE.tank || []);
 
-      <nav class="subtab-bar">
-        <button id="historyModeMonthBtn" class="subtab-btn subtab-active" data-mode="month">월별</button>
-        <button id="historyModeYearBtn" class="subtab-btn" data-mode="year">연도별</button>
-        <select id="historyFilterCategory" class="history-category-filter">
-          <option value="">전체 구분</option>
-          <option value="작업내역">작업 내역</option>
-          <option value="소독">소독</option>
-          <option value="저수조청소">저수조 청소</option>
-        </select>
-        <select id="historyFilterSite" class="history-site-filter">
-          <option value="">전체 현장</option>
-        </select>
-      </nav>
-      <section class="table-wrap">
-        <table id="historyTable">
-          <thead>
-            <tr>
-              <th class="col-tag">구분</th>
-              <th class="col-site sortable" data-sort="site_name">현장명<span class="sort-arrow"></span></th>
-              <th class="col-date sortable" data-sort="work_date">작업일<span class="sort-arrow"></span></th>
-              <th class="col-content">내용</th>
-              <th class="col-cost">비용</th>
-              <th class="col-check">품의</th>
-              <th class="col-check">입금</th>
-              <th class="col-date">입금일</th>
-              <th class="col-bank">입금 통장</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="historyBody"></tbody>
-        </table>
-        <p id="historyEmptyMsg" class="empty-msg hidden">등록된 내역이 없습니다.</p>
-      </section>
-    </div>
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return [].slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
-    <!-- 업무일지 화면 (현장명 / 작업내역 / 비고) -->
-    <div id="journalSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters">
-          <select id="journalFilterSite">
-            <option value="">전체 현장</option>
-          </select>
-          <select id="journalFilterMonth">
-            <option value="">전체 기간</option>
-          </select>
-          <select id="journalFilterDone">
-            <option value="">전체 상태</option>
-            <option value="0">미완료</option>
-            <option value="1">완료</option>
-          </select>
-          <button id="journalFilterResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-        <button id="addJournalBtn" class="btn btn-primary">+ 새 일지 추가</button>
-      </section>
+  /* ------------------------------------------------------------- 기본 UI 틀 */
+  var ui = document.createElement("div");
+  ui.innerHTML =
+    '<div class="ad-modal" id="adLogin"><div class="ad-card">' +
+      '<h3>관리자 로그인</h3><p class="ad-sub">사진과 문구를 수정하려면 로그인하세요.</p>' +
+      '<div class="ad-err" id="adLoginErr"></div>' +
+      '<div class="ad-field"><label for="adId">아이디</label><input id="adId" autocomplete="username" autocapitalize="off"></div>' +
+      '<div class="ad-field"><label for="adPw">비밀번호</label><input id="adPw" type="password" autocomplete="current-password"></div>' +
+      '<button class="ad-btn primary full" id="adDoLogin">로그인</button>' +
+      '<button class="ad-btn ghost full" id="adCancel" style="margin-top:8px">닫기</button>' +
+    '</div></div>' +
 
-      <section id="journalAddForm" class="add-form hidden">
-        <div class="add-form-grid">
-          <label class="field-label">작업 날짜
-            <input id="newJournalDate" type="date" required />
-          </label>
-          <select id="newJournalSite" required>
-            <option value="">현장 선택</option>
-          </select>
-          <input id="newJournalContent" type="text" placeholder="작업내역 입력" />
-          <input id="newJournalRemarks" type="text" placeholder="비고 입력" />
-        </div>
-        <div class="add-form-actions">
-          <button id="saveJournalBtn" class="btn btn-primary">저장</button>
-          <button id="cancelJournalBtn" class="btn btn-ghost">취소</button>
-        </div>
-        <p id="journalAddError" class="error-msg"></p>
-      </section>
+    '<div class="ad-bar" id="adBar">' +
+      '<span class="ad-logo">BMS 관리</span>' +
+      '<button class="ad-tab" data-mode="text">문구 수정</button>' +
+      '<button class="ad-tab" data-mode="img">사진 교체</button>' +
+      '<button class="ad-tab" data-panel="sites">관리 현장</button>' +
+      '<button class="ad-tab" data-panel="hero">첫 화면 슬라이드</button>' +
+      '<button class="ad-tab" data-panel="gallery">작업 사진</button>' +
+      '<button class="ad-tab" data-panel="info">연락처 · 제목</button>' +
+      '<span class="ad-spacer"></span>' +
+      '<span class="ad-count" id="adCount"></span>' +
+      '<button class="ad-btn gold" id="adSave">저장하기</button>' +
+      '<button class="ad-btn danger" id="adReset">처음 상태로</button>' +
+      '<button class="ad-btn ghost" id="adOut" style="color:#fff">로그아웃</button>' +
+    '</div>' +
 
-      <section class="export-bar">
-        <div class="export-group">
-          <span class="export-label">주간 시설 작업일지</span>
-          <input id="journalWeekPicker" type="week" />
-          <button id="downloadWeeklyBtn" class="btn btn-ghost">엑셀 다운로드</button>
-        </div>
-        <div class="export-group">
-          <span class="export-label">월간 시설 작업일지</span>
-          <input id="journalMonthPicker" type="month" />
-          <button id="downloadMonthlyBtn" class="btn btn-ghost">엑셀 다운로드</button>
-        </div>
-        <p id="exportError" class="error-msg"></p>
-      </section>
+    '<div class="ad-panel" id="adPanel"><div class="ad-phead"><h4 id="adPanelTitle"></h4>' +
+      '<button class="ad-x" id="adPanelClose" aria-label="닫기">×</button></div>' +
+      '<div class="ad-pbody" id="adPanelBody"></div>' +
+      '<div class="ad-pfoot"><button class="ad-btn gold" id="adPanelSave">저장하기</button>' +
+      '<button class="ad-btn ghost" id="adPanelDone">닫기</button></div></div>' +
 
-      <section class="table-wrap">
-        <table id="journalTable">
-          <thead>
-            <tr>
-              <th class="col-no">No.</th>
-              <th class="col-date">작업일</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content-wide">작업내역</th>
-              <th class="col-remarks">비고</th>
-              <th class="col-check">완료</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="journalBody"></tbody>
-        </table>
-        <p id="journalEmptyMsg" class="empty-msg hidden">등록된 업무일지가 없습니다.</p>
-      </section>
-    </div>
+    '<div class="ad-toast" id="adToast"></div>' +
+    '<div class="ad-busy" id="adBusy"><i></i></div>' +
+    '<input type="file" id="adFile" accept="image/*" style="display:none">';
+  (document.body || document.documentElement).appendChild(ui);
 
-    <!-- 업무 메모 화면 (No / 작업일 / 현장 / 업무 / 완료 — 마감기한 없음, 완료 내역도 항상 조회 가능) -->
-    <div id="workMemosSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters">
-          <select id="workMemoFilterSite">
-            <option value="">전체 현장</option>
-          </select>
-          <input id="workMemoFilterDate" type="date" title="특정 날짜만 보기" />
-          <select id="workMemoFilterDone">
-            <option value="">전체 상태</option>
-            <option value="0">미완료</option>
-            <option value="1">완료</option>
-          </select>
-          <button id="workMemoFilterResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-        <button id="addWorkMemoBtn" class="btn btn-primary">+ 새 메모 추가</button>
-      </section>
+  var elLogin = $("#adLogin"), elPanel = $("#adPanel"), elFile = $("#adFile");
 
-      <section id="workMemoAddForm" class="add-form hidden">
-        <div class="add-form-grid">
-          <label class="field-label">작업 날짜
-            <input id="newWorkMemoDate" type="date" required />
-          </label>
-          <select id="newWorkMemoSite" required>
-            <option value="">현장 선택</option>
-          </select>
-          <input id="newWorkMemoContent" type="text" placeholder="업무 내용 입력" />
-          <label class="toggle-chip toggle-chip-static">
-            <input id="newWorkMemoDone" type="checkbox" />
-            <span class="toggle-chip-face"><span class="toggle-chip-box"></span>완료</span>
-          </label>
-        </div>
-        <div class="add-form-actions">
-          <button id="saveWorkMemoBtn" class="btn btn-primary">저장</button>
-          <button id="cancelWorkMemoBtn" class="btn btn-ghost">취소</button>
-        </div>
-        <p id="workMemoAddError" class="error-msg"></p>
-      </section>
+  function toast(msg, bad) {
+    var t = $("#adToast");
+    t.textContent = msg;
+    t.className = "ad-toast on" + (bad ? " bad" : "");
+    clearTimeout(t._h);
+    t._h = setTimeout(function () { t.className = "ad-toast"; }, bad ? 5200 : 2600);
+  }
+  function busy(on) { $("#adBusy").classList.toggle("on", !!on); }
+  function bump() {
+    dirty = 1;
+    $("#adCount").textContent = "저장 안 된 수정 있음";
+  }
 
-      <section class="table-wrap">
-        <table id="workMemoTable">
-          <thead>
-            <tr>
-              <th class="col-no">No.</th>
-              <th class="col-date">작업일</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content-wide">업무</th>
-              <th class="col-check">완료</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="workMemoBody"></tbody>
-        </table>
-        <p id="workMemoEmptyMsg" class="empty-msg hidden">등록된 업무 메모가 없습니다.</p>
-      </section>
-    </div>
+  /* ------------------------------------------------------------------ 로그인 */
+  function openLogin() {
+    elLogin.classList.add("on");
+    setTimeout(function () {
+      var c = $(".ad-card", elLogin), r = c.getBoundingClientRect();
+      var bad = r.width < 60 || r.height < 60 || r.bottom < 10 || r.top > innerHeight - 10;
+      if (bad) {
+        var b = document.createElement("div");
+        b.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:99999;background:#a3271b;color:#fff;" +
+          "font:12px/1.5 system-ui,sans-serif;padding:10px 14px";
+        b.textContent = "진단: 카드 위치 " + Math.round(r.top) + "," + Math.round(r.left) +
+          " 크기 " + Math.round(r.width) + "x" + Math.round(r.height) +
+          " 화면 " + innerWidth + "x" + innerHeight + " — 이 문구를 캡처해 보내주세요";
+        (document.documentElement || document.body).appendChild(b);
+      }
+      var f = $("#adId"); if (f) f.focus();
+    }, 80);
+  }
+  function closeLogin() { elLogin.classList.remove("on"); $("#adLoginErr").className = "ad-err"; }
 
-    <!-- 민원 일지 화면 (작업일 / 현장명 / 내용 / 처리결과 / 완료 — 월별 그룹핑, 완료 내역은 아래로) -->
-    <div id="complaintsSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters">
-          <select id="complaintFilterSite">
-            <option value="">전체 현장</option>
-          </select>
-          <input id="complaintFilterDate" type="date" title="특정 날짜만 보기" />
-          <select id="complaintFilterDone">
-            <option value="">전체 상태</option>
-            <option value="0">미완료</option>
-            <option value="1">완료</option>
-          </select>
-          <button id="complaintFilterResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-        <button id="addComplaintBtn" class="btn btn-primary">+ 새 민원 추가</button>
-      </section>
+  $("#adCancel").onclick = closeLogin;
+  var loginDownOnBackdrop = false;
+  elLogin.addEventListener("mousedown", function (e) { loginDownOnBackdrop = (e.target === elLogin); });
+  elLogin.addEventListener("touchstart", function (e) { loginDownOnBackdrop = (e.target === elLogin); }, { passive: true });
+  elLogin.addEventListener("click", function (e) { if (e.target === elLogin && loginDownOnBackdrop) closeLogin(); });
+  $("#adPw").addEventListener("keydown", function (e) { if (e.key === "Enter") $("#adDoLogin").click(); });
 
-      <section id="complaintAddForm" class="add-form hidden">
-        <div class="add-form-grid">
-          <label class="field-label">작업일
-            <input id="newComplaintDate" type="date" required />
-          </label>
-          <select id="newComplaintSite" required>
-            <option value="">현장 선택</option>
-          </select>
-          <input id="newComplaintContent" type="text" placeholder="민원 내용 입력" />
-          <input id="newComplaintResult" type="text" placeholder="처리결과 입력" />
-          <label class="toggle-chip toggle-chip-static">
-            <input id="newComplaintDone" type="checkbox" />
-            <span class="toggle-chip-face"><span class="toggle-chip-box"></span>완료</span>
-          </label>
-        </div>
-        <div class="add-form-actions">
-          <button id="saveComplaintBtn" class="btn btn-primary">저장</button>
-          <button id="cancelComplaintBtn" class="btn btn-ghost">취소</button>
-        </div>
-        <p id="complaintAddError" class="error-msg"></p>
-      </section>
+  $("#adDoLogin").onclick = function () {
+    var id = $("#adId").value.trim(), pw = $("#adPw").value;
+    if (!id || !pw) { showLoginErr("아이디와 비밀번호를 모두 입력하세요."); return; }
+    busy(1);
+    fetch("/api/login", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ id: id, pw: pw }),
+    }).then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }); })
+      .then(function (x) {
+        busy(0);
+        if (x.d && x.d.ok) { closeLogin(); $("#adPw").value = ""; enable(); toast("로그인했습니다."); }
+        else showLoginErr((x.d && x.d.error) || "로그인에 실패했습니다.");
+      }).catch(function () { busy(0); showLoginErr("서버에 연결하지 못했습니다. 잠시 후 다시 시도하세요."); });
+  };
+  function showLoginErr(m) { var e = $("#adLoginErr"); e.textContent = m; e.className = "ad-err on"; }
 
-      <section class="table-wrap">
-        <table id="complaintTable">
-          <thead>
-            <tr>
-              <th class="col-date">작업일</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content">내용</th>
-              <th class="col-content">처리결과</th>
-              <th class="col-check">완료</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="complaintBody"></tbody>
-        </table>
-        <p id="complaintEmptyMsg" class="empty-msg hidden">등록된 민원 일지가 없습니다.</p>
-      </section>
-    </div>
+  var entry = $("#adminEntry");
+  if (entry) entry.addEventListener("click", function (e) { e.preventDefault(); openLogin(); });
+  window.addEventListener("hashchange", function () { if (location.hash === "#admin" && !adminOn) openLogin(); });
+  if (location.hash === "#admin") setTimeout(openLogin, 300);
 
-    <!-- 경리 업무일지 화면 (No / 현장 / 업무 / 마감기한 / 완료) -->
-    <div id="accountingSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters">
-          <select id="accountingFilterSite">
-            <option value="">전체 현장</option>
-          </select>
-          <input id="accountingFilterDate" type="date" title="특정 날짜만 보기" />
-          <select id="accountingFilterDone">
-            <option value="">전체 상태</option>
-            <option value="0">미완료</option>
-            <option value="1">완료</option>
-          </select>
-          <button id="accountingFilterResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-        <button id="addAccountingBtn" class="btn btn-primary">+ 새 업무 추가</button>
-      </section>
-      <p id="accountingListHint" class="search-hint"></p>
+  $("#adOut").onclick = function () {
+    if (dirty && !confirm("저장하지 않은 수정 내용이 사라집니다. 로그아웃할까요?")) return;
+    fetch("/api/session", { method: "DELETE" }).then(function () { location.href = "/"; });
+  };
 
-      <section id="accountingAddForm" class="add-form hidden">
-        <div class="add-form-grid">
-          <label class="field-label">작업 날짜
-            <input id="newAccountingDate" type="date" required />
-          </label>
-          <select id="newAccountingSite" required>
-            <option value="">현장 선택</option>
-          </select>
-          <input id="newAccountingContent" type="text" placeholder="업무 내용 입력" />
-          <label class="field-label">마감기한 (선택)
-            <input id="newAccountingDue" type="date" />
-          </label>
-          <label class="toggle-chip toggle-chip-static">
-            <input id="newAccountingDone" type="checkbox" />
-            <span class="toggle-chip-face"><span class="toggle-chip-box"></span>완료</span>
-          </label>
-        </div>
-        <div class="add-form-actions">
-          <button id="saveAccountingBtn" class="btn btn-primary">저장</button>
-          <button id="cancelAccountingBtn" class="btn btn-ghost">취소</button>
-        </div>
-        <p id="accountingAddError" class="error-msg"></p>
-      </section>
+  /* 이미 로그인된 상태면 자동으로 편집 도구 켜기 */
+  if (/(?:^|;\s*)bms_hint=1/.test(document.cookie)) {
+    fetch("/api/session").then(function (r) { return r.json(); })
+      .then(function (d) { if (d && d.ok) enable(); }).catch(function () {});
+  }
 
-      <section class="export-bar">
-        <div class="export-group">
-          <span class="export-label">경리 업무일지 다운로드</span>
-          <input id="accountingDayPicker" type="date" />
-          <button id="downloadAccountingBtn" class="btn btn-ghost">엑셀 다운로드</button>
-        </div>
-        <div class="export-group">
-          <span class="export-label">현재 목록 텍스트로 다운로드</span>
-          <button id="downloadAccountingTxtBtn" class="btn btn-ghost">텍스트(.txt) 다운로드</button>
-        </div>
-        <p id="accountingExportError" class="error-msg"></p>
-      </section>
+  function enable() {
+    adminOn = true;
+    document.body.classList.add("ad-on");
+    prepImages();
+    initHomeReorder();
+    setTimeout(function () {
+      var bar = document.querySelector(".ad-bar");
+      var shown = bar && getComputedStyle(bar).display !== "none";
+      if (!shown) {
+        var b = document.createElement("div");
+        b.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:99999;background:#a3271b;color:#fff;" +
+          "font:13px/1.5 system-ui,sans-serif;padding:12px 14px;white-space:pre-wrap;word-break:break-all";
+        b.textContent = "진단: 로그인은 됐지만(build " + (window.BMS_BUILD || "?") + ") 도구막대가 표시되지 않습니다. " +
+          "이 화면을 캡처해서 보내주세요. (참고: body class=" + document.body.className +
+          ", bar parent=" + (bar ? bar.parentElement.tagName : "없음") + ")";
+        (document.body || document.documentElement).appendChild(b);
+      }
+    }, 200);
+  }
 
-      <section class="table-wrap">
-        <table id="accountingTable">
-          <thead>
-            <tr>
-              <th class="col-no">No.</th>
-              <th class="col-date">작업일</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content-wide">업무</th>
-              <th class="col-date">마감기한</th>
-              <th class="col-check">완료</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="accountingBody"></tbody>
-        </table>
-        <p id="accountingEmptyMsg" class="empty-msg hidden">등록된 경리 업무일지가 없습니다.</p>
-      </section>
-    </div>
+  /* -------------------------------------------------------------- 문구 수정 */
+  function textMode(on) {
+    document.body.classList.toggle("ad-text", on);
+    $$("[data-t]").forEach(function (el) {
+      if (el.matches("[data-view-link]")) { el.removeAttribute("contenteditable"); return; }
+      if (on) {
+        el.setAttribute("contenteditable", "plaintext-only");
+        if (el.contentEditable !== "plaintext-only") el.setAttribute("contenteditable", "true");
+        el.setAttribute("spellcheck", "false");
+      } else el.removeAttribute("contenteditable");
+    });
+    if (on) toast("바꿀 문구를 눌러 고치세요. 메뉴 글자는 두 번 누르세요.");
+  }
 
-    <!-- 경리 업무일지 조회 화면 (월별/연간 통합 + 검색) -->
-    <div id="accountingOverviewSection" class="hidden">
-      <nav class="subtab-bar">
-        <button id="acctOverviewModeMonthBtn" class="subtab-btn subtab-active" data-mode="month">월별</button>
-        <button id="acctOverviewModeYearBtn" class="subtab-btn" data-mode="year">연도별</button>
-        <select id="acctOverviewFilterSite" class="history-site-filter">
-          <option value="">전체 현장</option>
-        </select>
-      </nav>
-      <section class="toolbar">
-        <div class="filters search-filters">
-          <select id="acctOverviewFilterDone">
-            <option value="">전체 상태</option>
-            <option value="0">미완료</option>
-            <option value="1">완료</option>
-          </select>
-          <input id="acctOverviewSearchInput" type="text" placeholder="현장명 또는 업무 내용 검색" />
-          <button id="acctOverviewSearchBtn" class="btn btn-primary">검색</button>
-          <button id="acctOverviewSearchResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-      </section>
-      <p id="acctOverviewSearchHint" class="search-hint hidden"></p>
+  document.addEventListener("focusin", function (e) {
+    var el = e.target.closest ? e.target.closest("[data-t]") : null;
+    if (el && el.isContentEditable) el._before = el.innerHTML;
+  });
+  document.addEventListener("focusout", function (e) {
+    var el = e.target.closest ? e.target.closest("[data-t]") : null;
+    if (!el || !el.hasAttribute("contenteditable")) return;
+    var html = el.innerHTML.replace(/<div>/g, "<br>").replace(/<\/div>/g, "")
+      .replace(/<(?!\/?br\s*\/?>)[^>]*>/g, "").trim();
+    el.innerHTML = html;
+    if (el._nav) { el.removeAttribute("contenteditable"); el._nav = false; }
+    if (el._before === html) return;
+    var k = el.dataset.t;
+    if (html === (window.BMS_TEXT_DEFAULT[k] || "")) delete C.text[k];
+    else C.text[k] = html;
+    el.classList.add("ad-changed");
+    bump();
+  });
+  document.addEventListener("keydown", function (e) {
+    var el = e.target.closest ? e.target.closest("[data-t]") : null;
+    if (!el || !el.isContentEditable) return;
+    if (e.key === "Escape") { el.innerHTML = el._before; el.blur(); }
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); el.blur(); }
+  });
+  document.addEventListener("dblclick", function (e) {
+    if (!document.body.classList.contains("ad-text")) return;
+    var el = e.target.closest ? e.target.closest("[data-t]") : null;
+    if (!el || el.isContentEditable) return;
+    el.setAttribute("contenteditable", "plaintext-only");
+    if (el.contentEditable !== "plaintext-only") el.setAttribute("contenteditable", "true");
+    el._nav = true; el._before = el.innerHTML; el.focus();
+  });
+  document.addEventListener("click", function (e) {
+    if (!document.body.classList.contains("ad-text")) return;
+    var a = e.target.closest("a[href]");
+    if (a && a.hasAttribute("contenteditable")) e.preventDefault();
+  });
 
-      <section class="table-wrap">
-        <table id="acctOverviewTable">
-          <thead>
-            <tr>
-              <th class="col-site" id="acctOverviewPeriodHeader">월</th>
-              <th class="col-cost">미완료 건수</th>
-              <th class="col-cost">완료 건수</th>
-              <th class="col-cost">합계 건수</th>
-              <th class="col-cost">참여 현장 수</th>
-            </tr>
-          </thead>
-          <tbody id="acctOverviewBody"></tbody>
-        </table>
-        <table id="acctOverviewSearchTable" class="hidden">
-          <thead>
-            <tr>
-              <th class="col-date">작업일</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content-wide">업무</th>
-              <th class="col-date">마감기한</th>
-              <th class="col-check">완료</th>
-            </tr>
-          </thead>
-          <tbody id="acctOverviewSearchBody"></tbody>
-        </table>
-        <p id="acctOverviewEmptyMsg" class="empty-msg hidden">표시할 내역이 없습니다.</p>
-      </section>
-    </div>
+  /* -------------------------------------------------------------- 사진 교체 */
+  function prepImages() {
+    $$("img[data-i],img[data-gal]").forEach(function (img) {
+      if (img._adReady) return;
+      img._adReady = true;
+      var p = img.parentElement;
+      if (!p) return;
+      p.classList.add("ad-imgwrap");
+      if (getComputedStyle(p).position === "static") p.classList.add("ad-relpos");
+      var b = document.createElement("button");
+      b.className = "ad-swap";
+      b.type = "button";
+      b.textContent = "사진 바꾸기";
+      b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); pickImage(img); };
+      p.appendChild(b);
+    });
+  }
+  function imgMode(on) {
+    document.body.classList.toggle("ad-img", on);
+    if (on) { prepImages(); toast("바꿀 사진 위의 “사진 바꾸기” 를 누르세요."); }
+  }
 
-    <!-- 후속 작업 화면 (앞으로 진행해야 하는 업무 등록/조회) -->
-    <div id="followupSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters">
-          <select id="followupFilterSite">
-            <option value="">전체 현장</option>
-          </select>
-          <select id="followupFilterStatus">
-            <option value="">전체 상태</option>
-            <option value="0">대기</option>
-            <option value="1">완료</option>
-          </select>
-          <button id="followupFilterResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-        <button id="addFollowupBtn" class="btn btn-primary">+ 후속 작업 추가</button>
-      </section>
+  function pickImage(img) {
+    elFile.value = "";
+    elFile.onchange = function () {
+      var f = elFile.files && elFile.files[0];
+      if (!f) return;
+      upload(f, isLogo(img) ? 700 : 1800).then(function (url) {
+        applyImage(img, url);
+        toast("사진을 바꿨습니다. 저장하기를 눌러야 반영됩니다.");
+        bump();
+      }).catch(function (err) { toast(err.message || "사진 업로드에 실패했습니다.", 1); });
+    };
+    elFile.click();
+  }
+  function isLogo(img) { return img.dataset.i === "logo"; }
 
-      <section id="followupAddForm" class="add-form hidden">
-        <div class="add-form-grid">
-          <select id="newFollowupSite" required>
-            <option value="">현장 선택</option>
-          </select>
-          <input id="newFollowupContent" type="text" placeholder="처리할 내용 입력" />
-          <label class="field-label">예정일 (선택)
-            <input id="newFollowupDue" type="date" />
-          </label>
-          <input id="newFollowupRemarks" type="text" placeholder="비고 입력" />
-        </div>
-        <div class="add-form-actions">
-          <button id="saveFollowupBtn" class="btn btn-primary">저장</button>
-          <button id="cancelFollowupBtn" class="btn btn-ghost">취소</button>
-        </div>
-        <p id="followupAddError" class="error-msg"></p>
-      </section>
+  function applyImage(img, url) {
+    if (img.dataset.gal) {
+      var p = img.dataset.gal.split(":"), kind = p[0], i = +p[1];
+      if (kind === "hero" && C.hero[i]) C.hero[i].image = url;
+      if (kind === "site" && C.sites[i]) C.sites[i].image = url;
+      if (kind === "disinfect" && C.disinfect[i]) C.disinfect[i].image = url;
+      if (kind === "tank" && C.tank[i]) C.tank[i].image = url;
+      $$('img[data-gal="' + img.dataset.gal + '"]').forEach(function (x) { x.src = url; });
+    } else if (img.dataset.i) {
+      C.images[img.dataset.i] = url;
+      $$('img[data-i="' + img.dataset.i + '"]').forEach(function (x) { x.src = url; });
+    }
+  }
 
-      <nav class="subtab-bar">
-        <button id="followupViewListBtn" class="subtab-btn subtab-active" data-view="list">목록 보기</button>
-        <button id="followupViewCalendarBtn" class="subtab-btn" data-view="calendar">달력 보기</button>
-      </nav>
+  /* 브라우저에서 미리 줄여서 올리기 (용량·속도 절약) */
+  function upload(file, maxSide) {
+    busy(1);
+    return shrink(file, maxSide).then(function (blob) {
+      return fetch("/api/img", { method: "POST", headers: { "content-type": blob.type }, body: blob })
+        .then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }); })
+        .then(function (x) {
+          busy(0);
+          if (!x.d || !x.d.ok) throw new Error((x.d && x.d.error) || "업로드 실패");
+          return x.d.url;
+        });
+    }).catch(function (e) { busy(0); throw e; });
+  }
 
-      <section id="followupListView" class="table-wrap">
-        <table id="followupTable">
-          <thead>
-            <tr>
-              <th class="col-no">No.</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content-wide">내용</th>
-              <th class="col-date">예정일</th>
-              <th class="col-remarks">비고</th>
-              <th class="col-check">완료</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="followupBody"></tbody>
-        </table>
-        <p id="followupEmptyMsg" class="empty-msg hidden">등록된 후속 작업이 없습니다.</p>
-      </section>
+  function shrink(file, maxSide) {
+    return new Promise(function (res, rej) {
+      if (!/^image\//.test(file.type)) return rej(new Error("사진 파일이 아닙니다."));
+      if (file.type === "image/gif") return res(file);
+      var url = URL.createObjectURL(file);
+      var im = new Image();
+      im.onload = function () {
+        URL.revokeObjectURL(url);
+        var w = im.naturalWidth, h = im.naturalHeight;
+        var r = Math.min(1, maxSide / Math.max(w, h));
+        var cw = Math.round(w * r), ch = Math.round(h * r);
+        var cv = document.createElement("canvas");
+        cv.width = cw; cv.height = ch;
+        cv.getContext("2d").drawImage(im, 0, 0, cw, ch);
+        cv.toBlob(function (b) {
+          if (!b) return res(file);
+          res(b.size < file.size || r < 1 ? b : file);
+        }, "image/webp", 0.85);
+      };
+      im.onerror = function () { URL.revokeObjectURL(url); rej(new Error("사진을 읽지 못했습니다.")); };
+      im.src = url;
+    });
+  }
 
-      <section id="followupCalendarView" class="calendar-view hidden">
-        <div class="calendar-header">
-          <button id="followupCalPrevBtn" class="btn btn-ghost btn-sm" type="button">◀</button>
-          <h3 id="followupCalTitle"></h3>
-          <button id="followupCalNextBtn" class="btn btn-ghost btn-sm" type="button">▶</button>
-          <button id="followupCalTodayBtn" class="btn btn-ghost btn-sm" type="button">오늘</button>
-        </div>
+  /* ------------------------------------------------------------------ 패널 */
+  var PANELS = {
+    sites: { title: "관리 현장 목록", render: renderSites },
+    hero: { title: "첫 화면 슬라이드", render: renderHero },
+    gallery: { title: "작업 사진 · 설명", render: renderGallery },
+    info: { title: "연락처 · 사이트 제목", render: renderInfo },
+  };
+  var openPanelKey = null;
 
-        <div id="followupCalNoDueWrap" class="cal-nodue hidden">
-          <span class="cal-nodue-label">예정일 미정</span>
-          <div id="followupCalNoDueList" class="cal-nodue-list"></div>
-        </div>
+  function openPanel(k) {
+    openPanelKey = k;
+    $("#adPanelTitle").textContent = PANELS[k].title;
+    PANELS[k].render();
+    elPanel.classList.add("on");
+  }
+  function closePanel() { elPanel.classList.remove("on"); openPanelKey = null; setTab(null); }
+  $("#adPanelClose").onclick = $("#adPanelDone").onclick = closePanel;
+  $("#adPanelSave").onclick = function () { save(); };
 
-        <div class="calendar-grid cal-weekday-row">
-          <div class="cal-weekday cal-sun">일</div>
-          <div class="cal-weekday">월</div>
-          <div class="cal-weekday">화</div>
-          <div class="cal-weekday">수</div>
-          <div class="cal-weekday">목</div>
-          <div class="cal-weekday">금</div>
-          <div class="cal-weekday cal-sat">토</div>
-        </div>
-        <div class="calendar-grid" id="followupCalDays"></div>
+  function thumbHTML(url, alt) {
+    return url
+      ? '<img class="ad-thumb" src="' + esc(url) + '" alt="' + esc(alt || "") + '" title="눌러서 사진 바꾸기">'
+      : '<div class="ad-thumb ph" title="눌러서 사진 넣기">사진 없음<br>(기본 그림)</div>';
+  }
+  function bindThumb(node, obj, onDone) {
+    node.style.cursor = "pointer";
+    node.onclick = function () {
+      elFile.value = "";
+      elFile.onchange = function () {
+        var f = elFile.files && elFile.files[0];
+        if (!f) return;
+        upload(f, 1800).then(function (url) { obj.image = url; bump(); onDone(); toast("사진을 바꿨습니다."); })
+          .catch(function (e) { toast(e.message, 1); });
+      };
+      elFile.click();
+    };
+  }
+  function moveTools(arr, i, redraw) {
+    return '<button class="ad-mini" data-mv="' + i + ':-1" title="위로">↑</button>' +
+           '<button class="ad-mini" data-mv="' + i + ':1" title="아래로">↓</button>' +
+           '<button class="ad-mini del" data-del="' + i + '" title="삭제">×</button>';
+  }
+  function delTool(i) {
+    return '<button class="ad-mini del" data-del="' + i + '" title="삭제">×</button>';
+  }
+  /* 순서가 바뀐 뒤 화면 속 사진(data-gal) 번호를 새 순서에 맞춤 — 사진 바꾸기가 엉뚱한 항목에 들어가지 않게 */
+  function galKind(arr) {
+    return arr === C.sites ? "site" : arr === C.hero ? "hero" : arr === C.disinfect ? "disinfect" : arr === C.tank ? "tank" : "";
+  }
+  function remapGal(arr, before) {
+    var kind = galKind(arr); if (!kind) return;
+    $$('img[data-gal^="' + kind + ':"]').forEach(function (img) {
+      var k = +img.dataset.gal.split(":")[1], n = arr.indexOf(before[k]);
+      if (n >= 0) img.dataset.gal = kind + ":" + n;
+    });
+  }
+  /* 손잡이(⠿)를 잡고 위아래로 끌어서 순서 바꾸기 — PC 마우스·모바일 터치 모두 */
+  function wireDrag(body, arr, redraw) {
+    var items = $$(".ad-item", body);
+    if (items.length < 2) return;
+    items.forEach(function (it, i) {
+      it.dataset.idx = i;
+      var top = $(".ad-itop", it); if (!top) return;
+      var h = document.createElement("span");
+      h.className = "ad-handle"; h.title = "잡고 끌어서 순서 바꾸기"; h.textContent = "⠿";
+      top.insertBefore(h, top.firstChild);
+      h.addEventListener("pointerdown", function (e) {
+        if (e.button !== 0) return;
+        e.preventDefault();
+        it.classList.add("ad-dragging"); body.classList.add("ad-sorting");
+        var lastY = e.clientY, timer = setInterval(function () {
+          var r = body.getBoundingClientRect();
+          if (lastY < r.top + 60) body.scrollTop -= 14; else if (lastY > r.bottom - 60) body.scrollTop += 14;
+          place();
+        }, 30);
+        function place() {
+          var others = $$(".ad-item", body).filter(function (n) { return n !== it; });
+          var target = null;
+          for (var k = 0; k < others.length; k++) {
+            var rr = others[k].getBoundingClientRect();
+            if (lastY < rr.top + rr.height / 2) { target = others[k]; break; }
+          }
+          if (target) { if (it.nextElementSibling !== target) target.parentNode.insertBefore(it, target); }
+          else { var last = others[others.length - 1]; if (last.nextElementSibling !== it) last.parentNode.insertBefore(it, last.nextSibling); }
+        }
+        function move(ev) { lastY = ev.clientY; place(); }
+        function up() {
+          clearInterval(timer);
+          window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); window.removeEventListener("pointercancel", up);
+          it.classList.remove("ad-dragging"); body.classList.remove("ad-sorting");
+          var order = $$(".ad-item", body).map(function (n) { return +n.dataset.idx; });
+          if (order.some(function (v, k) { return v !== k; })) {
+            var before = arr.slice(), copy = order.map(function (v) { return arr[v]; });
+            arr.length = 0; copy.forEach(function (x) { arr.push(x); });
+            remapGal(arr, before); bump();
+          }
+          redraw();
+        }
+        window.addEventListener("pointermove", move); window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
+      });
+    });
+  }
+  function wireList(body, arr, redraw) {
+    wireDrag(body, arr, redraw);
+    $$("[data-mv]", body).forEach(function (b) {
+      b.onclick = function () {
+        var p = b.dataset.mv.split(":"), i = +p[0], d = +p[1], t = i + d;
+        if (t < 0 || t >= arr.length) return;
+        var before = arr.slice(), tmp = arr[i]; arr[i] = arr[t]; arr[t] = tmp; remapGal(arr, before);
+        bump(); redraw();
+      };
+    });
+    $$("[data-del]", body).forEach(function (b) {
+      b.onclick = function () {
+        var i = +b.dataset.del;
+        if (!confirm("이 항목을 삭제할까요?")) return;
+        arr.splice(i, 1); bump(); redraw();
+      };
+    });
+  }
 
-        <section id="followupCalDetail" class="cal-detail hidden">
-          <div class="cal-detail-header">
-            <h4 id="followupCalDetailTitle"></h4>
-            <button id="followupCalAddForDateBtn" class="btn btn-primary btn-sm" type="button">+ 이 날짜에 추가</button>
-          </div>
-          <div id="followupCalDetailList"></div>
-          <p id="followupCalDetailEmpty" class="empty-msg hidden">이 날짜에 등록된 후속 작업이 없습니다.</p>
-        </section>
-      </section>
-    </div>
+  /* --- 관리 현장 */
+  function renderSites() {
+    var body = $("#adPanelBody"), arr = C.sites;
+    var cats = [];
+    arr.forEach(function (s) { if (s.category && cats.indexOf(s.category) < 0) cats.push(s.category); });
+    body.innerHTML =
+      '<p class="ad-hint">건물 이름 · 주소 · 분류를 고치거나, 새 현장을 추가할 수 있습니다. 사진을 누르면 바꿀 수 있습니다. <b>이 목록 순서대로 첫 화면 현장 슬라이드에 왼쪽부터 나옵니다.</b> 왼쪽 ⠿ 손잡이를 잡고 위아래로 끌면 순서가 바뀝니다. (↑ ↓ 한 칸씩, ⤒ 맨 앞으로도 가능 · 관리 현장 페이지는 가나다순으로 표시) 분류는 “관리 현장” 페이지의 위쪽 버튼으로 자동 생성됩니다.</p>' +
+      arr.map(function (s, i) {
+        return '<div class="ad-item"><div class="ad-itop"><span class="ad-no">' + (i + 1) + '</span>' +
+          '<b>' + esc(s.name || "이름 없음") + '</b>' + (i > 0 ? '<button class="ad-mini" data-top="' + i + '" title="맨 앞으로">⤒</button>' : '') + moveTools(arr, i) + '</div>' +
+          '<div class="ad-imgrow"><span data-th="' + i + '">' + thumbHTML(s.image, s.name) + '</span>' +
+          '<div class="ad-fields">' +
+            '<div class="ad-field"><label>건물 이름</label><input data-f="' + i + ':name" value="' + esc(s.name) + '"></div>' +
+            '<div class="ad-field"><label>주소</label><input data-f="' + i + ':address" value="' + esc(s.address) + '"></div>' +
+            '<div class="ad-field"><label>분류</label><input data-f="' + i + ':category" list="adCats" value="' + esc(s.category) + '"></div>' +
+          '</div></div></div>';
+      }).join("") +
+      '<datalist id="adCats">' + cats.map(function (c) { return '<option value="' + esc(c) + '">'; }).join("") + '</datalist>' +
+      '<button class="ad-btn primary full" id="adAddSite">＋ 현장 추가</button>';
 
-    <!-- 작업 내역 및 시설 업무일지 조회 화면 (월별/연간 통합 + 검색) -->
-    <div id="overviewSection" class="hidden">
-      <nav class="subtab-bar">
-        <button id="overviewModeMonthBtn" class="subtab-btn subtab-active" data-mode="month">월별</button>
-        <button id="overviewModeYearBtn" class="subtab-btn" data-mode="year">연도별</button>
-        <select id="overviewFilterSite" class="history-site-filter">
-          <option value="">전체 현장</option>
-        </select>
-      </nav>
-      <section class="toolbar">
-        <div class="filters search-filters">
-          <select id="overviewFilterType">
-            <option value="all">전체 (청구 내역 + 시설 업무일지)</option>
-            <option value="record">청구 내역만 (작업내역·소독·저수조 청소)</option>
-            <option value="journal">시설 업무일지만</option>
-          </select>
-          <input id="overviewSearchInput" type="text" placeholder="현장명 또는 작업내용/비고 검색" />
-          <button id="overviewSearchBtn" class="btn btn-primary">검색</button>
-          <button id="overviewSearchResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-      </section>
-      <p id="overviewSearchHint" class="search-hint hidden"></p>
+    wireFields(body, arr, renderSites);
+    wireList(body, arr, renderSites);
+    $$("[data-top]", body).forEach(function (b) {
+      b.onclick = function () { var i = +b.dataset.top, before = arr.slice(); arr.unshift(arr.splice(i, 1)[0]); remapGal(arr, before); bump(); renderSites(); };
+    });
+    $$("[data-th]", body).forEach(function (n) { bindThumb(n, arr[+n.dataset.th], renderSites); });
+    $("#adAddSite").onclick = function () {
+      var s = { name: "새 현장", address: "", category: cats[0] || "건물종합관리업", image: "" };
+      arr.push(s);
+      bump(); renderSites();
+      var items = $$(".ad-item", body), idx = arr.indexOf(s);
+      if (items[idx]) items[idx].scrollIntoView({ block: "center" });
+    };
+  }
 
-      <section class="table-wrap">
-        <table id="overviewTable">
-          <thead>
-            <tr>
-              <th class="col-site" id="overviewPeriodHeader">월</th>
-              <th class="col-cost">청구 내역 건수</th>
-              <th class="col-cost">시설 업무일지 건수</th>
-              <th class="col-cost">합계 건수</th>
-              <th class="col-cost">참여 현장 수</th>
-            </tr>
-          </thead>
-          <tbody id="overviewBody"></tbody>
-        </table>
-        <table id="overviewSearchTable" class="hidden">
-          <thead>
-            <tr>
-              <th class="col-date">작업일</th>
-              <th class="col-site">구분</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content-wide">작업내용</th>
-              <th class="col-remarks">비고</th>
-            </tr>
-          </thead>
-          <tbody id="overviewSearchBody"></tbody>
-        </table>
-        <p id="overviewEmptyMsg" class="empty-msg hidden">표시할 내역이 없습니다.</p>
-      </section>
-    </div>
+  /* --- 첫 화면 슬라이드 */
+  function renderHero() {
+    var body = $("#adPanelBody"), arr = C.hero;
+    body.innerHTML =
+      '<p class="ad-hint">홈 화면 맨 위에서 넘어가는 큰 사진과 문구입니다. 제목은 두 줄로 나눠 입력하세요. 사진을 누르면 바꿀 수 있고, 왼쪽 ⠿ 손잡이를 잡고 위아래로 끌면 넘어가는 순서가 바뀝니다.</p>' +
+      arr.map(function (s, i) {
+        var l = s.lines || [];
+        return '<div class="ad-item"><div class="ad-itop"><span class="ad-no">' + (i + 1) + '</span>' +
+          '<b>' + esc(l[0] || "") + '</b>' + moveTools(arr, i) + '</div>' +
+          '<div class="ad-imgrow"><span data-th="' + i + '">' + thumbHTML(s.image, l[0]) + '</span>' +
+          '<div class="ad-fields">' +
+            '<div class="ad-field"><label>작은 영문 라벨</label><input data-f="' + i + ':kicker" value="' + esc(s.kicker) + '"></div>' +
+            '<div class="ad-field"><label>제목 첫째 줄</label><input data-f="' + i + ':line0" value="' + esc(l[0]) + '"></div>' +
+            '<div class="ad-field"><label>제목 둘째 줄</label><input data-f="' + i + ':line1" value="' + esc(l[1]) + '"></div>' +
+            '<div class="ad-field"><label>설명</label><textarea data-f="' + i + ':copy" rows="3">' + esc(s.copy) + '</textarea></div>' +
+          '</div></div></div>';
+      }).join("") +
+      '<button class="ad-btn primary full" id="adAddHero">＋ 슬라이드 추가</button>';
 
-    <!-- 현장별 계좌번호 정리 화면 (관리비 납부 계좌 안내 문구 복사) -->
-    <div id="siteAccountsSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters search-filters">
-          <input id="siteAccountsSearchInput" type="text" placeholder="현장명·은행·예금주·계좌번호 검색" />
-          <button id="siteAccountsSearchResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-        <button id="addSiteAccountBtn" class="btn btn-primary">+ 새 계좌 추가</button>
-      </section>
+    wireFields(body, arr, renderHero, true);
+    wireList(body, arr, renderHero);
+    $$("[data-th]", body).forEach(function (n) { bindThumb(n, arr[+n.dataset.th], renderHero); });
+    $("#adAddHero").onclick = function () {
+      arr.push({ image: (arr[0] && arr[0].image) || "", kicker: "BMS", lines: ["새 제목", ""], copy: "" });
+      bump(); renderHero(); body.scrollTop = body.scrollHeight;
+    };
+  }
 
-      <section id="siteAccountAddForm" class="add-form hidden">
-        <div class="add-form-grid">
-          <input id="newSiteAccountSite" type="text" placeholder="현장명 입력" />
-          <input id="newSiteAccountBank" type="text" placeholder="은행명 입력" />
-          <input id="newSiteAccountHolder" type="text" placeholder="예금주 입력" />
-          <input id="newSiteAccountNumber" type="text" placeholder="계좌번호 입력" />
-        </div>
-        <div class="add-form-actions">
-          <button id="saveSiteAccountBtn" class="btn btn-primary">저장</button>
-          <button id="cancelSiteAccountBtn" class="btn btn-ghost">취소</button>
-        </div>
-        <p id="siteAccountAddError" class="error-msg"></p>
-      </section>
+  /* --- 작업 사진 갤러리 */
+  var galTab = "disinfect";
+  function renderGallery() {
+    var body = $("#adPanelBody");
+    var arr = galTab === "disinfect" ? C.disinfect : C.tank;
+    body.innerHTML =
+      '<div class="ad-secs"><button data-g="disinfect" class="' + (galTab === "disinfect" ? "on" : "") + '">소독(방역)</button>' +
+      '<button data-g="tank" class="' + (galTab === "tank" ? "on" : "") + '">저수조 청소</button></div>' +
+      '<p class="ad-hint">사진을 넣지 않으면 기본 일러스트가 보입니다. 실제 작업 사진을 넣으면 그 사진으로 바뀝니다.</p>' +
+      arr.map(function (s, i) {
+        return '<div class="ad-item"><div class="ad-itop"><span class="ad-no">' + (i + 1) + '</span>' +
+          '<b>' + esc(s.caption) + '</b>' + moveTools(arr, i) + '</div>' +
+          '<div class="ad-imgrow"><span data-th="' + i + '">' + thumbHTML(s.image, s.caption) + '</span>' +
+          '<div class="ad-fields"><div class="ad-field"><label>설명 문구</label>' +
+          '<input data-f="' + i + ':caption" value="' + esc(s.caption) + '"></div>' +
+          (s.image ? '<button class="ad-btn ghost" data-rm="' + i + '">기본 그림으로 되돌리기</button>' : "") +
+          '</div></div></div>';
+      }).join("") +
+      '<button class="ad-btn primary full" id="adAddGal">＋ 항목 추가</button>';
 
-      <section class="table-wrap">
-        <table id="siteAccountsTable">
-          <thead>
-            <tr>
-              <th class="col-site">현장명</th>
-              <th>은행</th>
-              <th>예금주</th>
-              <th class="col-content-wide">계좌번호</th>
-              <th>납부금액</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="siteAccountsBody"></tbody>
-        </table>
-        <p id="siteAccountsEmptyMsg" class="empty-msg hidden">등록된 계좌 정보가 없습니다. "+ 새 계좌 추가"로 등록해주세요.</p>
-      </section>
-    </div>
+    $$("[data-g]", body).forEach(function (b) { b.onclick = function () { galTab = b.dataset.g; renderGallery(); }; });
+    wireFields(body, arr, renderGallery);
+    wireList(body, arr, renderGallery);
+    $$("[data-th]", body).forEach(function (n) { bindThumb(n, arr[+n.dataset.th], renderGallery); });
+    $$("[data-rm]", body).forEach(function (b) {
+      b.onclick = function () { arr[+b.dataset.rm].image = ""; bump(); renderGallery(); };
+    });
+    $("#adAddGal").onclick = function () {
+      arr.push({ caption: "새 항목", image: "" }); bump(); renderGallery(); body.scrollTop = body.scrollHeight;
+    };
+  }
 
-    <!-- 현장별 1년 스케줄표 (보험 만기·법정 점검·소독·저수조청소 등 반복 일정 관리) -->
-    <div id="siteSchedulesSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters search-filters">
-          <select id="scheduleFilterSite">
-            <option value="">전체 현장</option>
-          </select>
-          <select id="scheduleFilterTag">
-            <option value="">전체 태그</option>
-          </select>
-          <input id="scheduleSearchInput" type="text" placeholder="현장명·구분·비고 검색" />
-          <button id="scheduleSearchResetBtn" class="btn btn-ghost">초기화</button>
-        </div>
-        <button id="addScheduleBtn" class="btn btn-primary">+ 일정 추가</button>
-      </section>
+  /* --- 연락처 · 사이트 제목 */
+  function renderInfo() {
+    var d = window.BMS_CONTACT_DEFAULT || {}, c = C.contact, m = C.meta;
+    var f = [
+      ["tel", "대표전화"], ["manager", "담당자"], ["email", "이메일"],
+      ["fax", "팩스"], ["address", "주소"],
+    ];
+    $("#adPanelBody").innerHTML =
+      '<p class="ad-hint">여기서 고치면 홈페이지 안의 모든 위치(연락처 화면·맨 아래 등)와 전화걸기·메일보내기 링크가 함께 바뀝니다.</p>' +
+      '<div class="ad-item">' + f.map(function (x) {
+        return '<div class="ad-field"><label>' + x[1] + '</label><input data-c="' + x[0] + '" value="' +
+          esc(c[x[0]] != null ? c[x[0]] : d[x[0]] || "") + '"></div>';
+      }).join("") + '</div>' +
+      '<div class="ad-item"><div class="ad-field"><label>온라인 문의 받기 키 (Web3Forms Access Key)</label>' +
+      '<input data-m="formKey" placeholder="예: 1a2b3c4d-...." value="' + esc(m.formKey || "") + '"></div>' +
+      '<p class="ad-hint" style="margin:6px 0 0">web3forms.com 에서 문의를 받을 이메일을 넣으면 키가 메일로 옵니다. 그 키를 여기에 붙여넣고 저장하면, 방문자가 로그인 없이 “문의 보내기”만 눌러도 그 이메일로 문의가 도착합니다. 비워두면 예전처럼 방문자의 메일 앱이 열립니다.</p></div>' +
+      '<div class="ad-item"><div class="ad-field"><label>브라우저 탭 제목</label>' +
+      '<input data-m="title" value="' + esc(m.title || document.title) + '"></div>' +
+      '<div class="ad-field"><label>검색결과 설명문 (2~3줄)</label><textarea data-m="desc" rows="3">' +
+      esc(m.desc || (document.querySelector('meta[name="description"]') || {}).content || "") + '</textarea></div></div>';
 
-      <section id="scheduleAddForm" class="add-form hidden">
-        <div class="add-form-grid">
-          <select id="newScheduleSite">
-            <option value="">현장 선택</option>
-          </select>
-          <input id="newScheduleCategory" type="text" placeholder="구분 (예: 승강기안전검사)" />
-          <input id="newScheduleRemarks" type="text" placeholder="비고 입력 (업체명 등)" />
-          <label class="field-label">만기 도래일
-            <input id="newScheduleDue" type="date" />
-          </label>
-          <input id="newScheduleAmount" type="text" placeholder="금액 입력" />
-          <input id="newScheduleFeeNote" type="text" placeholder="관리비 적용 (예: 12개월)" />
-          <select id="newScheduleTag"></select>
-        </div>
-        <div class="add-form-actions">
-          <button id="saveScheduleBtn" class="btn btn-primary">저장</button>
-          <button id="cancelScheduleBtn" class="btn btn-ghost">취소</button>
-        </div>
-        <p id="scheduleAddError" class="error-msg"></p>
-      </section>
+    $$("#adPanelBody [data-c]").forEach(function (inp) {
+      inp.oninput = function () { c[inp.dataset.c] = inp.value; window.bmsApplyContact(c); bump(); };
+    });
+    $$("#adPanelBody [data-m]").forEach(function (inp) {
+      inp.oninput = function () {
+        m[inp.dataset.m] = inp.value; bump();
+        if (inp.dataset.m === "title") document.title = inp.value;
+      };
+    });
+  }
 
-      <section class="export-bar">
-        <div class="export-group">
-          <span class="export-label">월별 스케줄 텍스트로 다운로드</span>
-          <input id="scheduleExportMonth" type="month" />
-          <button id="downloadScheduleTxtBtn" class="btn btn-ghost">텍스트(.txt) 다운로드</button>
-        </div>
-        <p id="scheduleExportError" class="error-msg"></p>
-      </section>
+  function wireFields(body, arr, redraw, heroLines) {
+    $$("[data-f]", body).forEach(function (inp) {
+      inp.oninput = function () {
+        var p = inp.dataset.f.split(":"), i = +p[0], k = p[1];
+        if (heroLines && (k === "line0" || k === "line1")) {
+          arr[i].lines = arr[i].lines || [];
+          arr[i].lines[k === "line0" ? 0 : 1] = inp.value;
+        } else arr[i][k] = inp.value;
+        bump();
+      };
+    });
+  }
 
-      <nav class="subtab-bar">
-        <button id="scheduleViewListBtn" class="subtab-btn subtab-active" data-view="list">목록 보기</button>
-        <button id="scheduleViewCalendarBtn" class="subtab-btn" data-view="calendar">달력 보기</button>
-      </nav>
+  /* ------------------------------------------- 첫 화면 현장 슬라이드에서 바로 순서 바꾸기 */
+  var reorderOn = false;
+  function initHomeReorder() {
+    var track = document.getElementById("homeSiteTrack");
+    var ctr = document.querySelector(".site-carousel .carousel-controls");
+    if (!track || !ctr || $("#adOrdBox")) return;
+    var box = document.createElement("div");
+    box.id = "adOrdBox"; box.className = "ad-ordbox";
+    box.innerHTML = '<span class="ad-ordhint">카드를 잡고 좌우로 끌어서 옮기거나 ◀ ▶ 버튼을 누르세요.</span>' +
+      '<button type="button" class="ad-ordbtn" id="adOrdToggle">현장 순서 편집</button>' +
+      '<button type="button" class="ad-ordbtn gold" id="adOrdSave">저장하기</button>';
+    ctr.insertBefore(box, ctr.firstChild);
+    $("#adOrdToggle").onclick = function () { setReorder(!reorderOn); };
+    $("#adOrdSave").onclick = function () { save(); };
+    track.addEventListener("click", function (e) {
+      if (!reorderOn) return;
+      var b = e.target.closest("[data-ord]");
+      e.preventDefault(); e.stopPropagation();
+      if (!b) return;
+      var p = b.dataset.ord.split(":"), i = +p[0], t = i + (+p[1]);
+      if (t < 0 || t >= C.sites.length) return;
+      var order = C.sites.map(function (_, k) { return k; });
+      order.splice(t, 0, order.splice(i, 1)[0]);
+      applyOrder(order);
+    }, true);
+    track.addEventListener("pointerdown", function (e) {
+      if (!reorderOn || e.button !== 0 || e.target.closest("[data-ord]")) return;
+      var card = e.target.closest(".site-card"); if (!card) return;
+      e.preventDefault(); e.stopPropagation();
+      card.classList.add("ad-lift"); track.classList.add("ad-ordering");
+      var lastX = e.clientX, timer = setInterval(function () {
+        var r = track.getBoundingClientRect();
+        if (lastX < r.left + 80) track.scrollLeft -= 18; else if (lastX > r.right - 80) track.scrollLeft += 18;
+        place();
+      }, 30);
+      function place() {
+        var others = [].slice.call(track.children).filter(function (n) { return n !== card; }), target = null;
+        for (var k = 0; k < others.length; k++) {
+          var rr = others[k].getBoundingClientRect();
+          if (lastX < rr.left + rr.width / 2) { target = others[k]; break; }
+        }
+        if (target) { if (card.nextElementSibling !== target) track.insertBefore(card, target); }
+        else if (track.lastElementChild !== card) track.appendChild(card);
+      }
+      function move(ev) { lastX = ev.clientX; place(); }
+      function up() {
+        clearInterval(timer);
+        window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); window.removeEventListener("pointercancel", up);
+        card.classList.remove("ad-lift"); track.classList.remove("ad-ordering");
+        applyOrder([].slice.call(track.children).map(function (n) { return +n.dataset.idx; }));
+      }
+      window.addEventListener("pointermove", move); window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
+    }, true);
+  }
+  function applyOrder(order) {
+    if (order.some(function (v, k) { return v !== k; })) {
+      var before = C.sites.slice(), copy = order.map(function (v) { return C.sites[v]; });
+      C.sites.length = 0; copy.forEach(function (x) { C.sites.push(x); });
+      remapGal(C.sites, before); bump();
+      if (openPanelKey === "sites") renderSites();
+    }
+    drawHomeCards();
+  }
+  function drawHomeCards() {
+    var track = document.getElementById("homeSiteTrack"), x = track.scrollLeft, n = C.sites.length;
+    track.innerHTML = C.sites.map(function (s, i) {
+      return '<article class="site-card in" data-idx="' + i + '"><div class="site-image"><img data-gal="site:' + i + '" src="' + esc(s.image) + '" alt="' + esc(s.name) + ' 대표 이미지" draggable="false"><span class="site-badge">' + esc(s.category) + '</span>' +
+        (reorderOn ? '<span class="ad-ordno">' + (i + 1) + '</span><span class="ad-ordarrows">' +
+          (i > 0 ? '<button type="button" data-ord="' + i + ':-1" title="왼쪽으로">◀</button>' : '') +
+          (i < n - 1 ? '<button type="button" data-ord="' + i + ':1" title="오른쪽으로">▶</button>' : '') + '</span>' : '') +
+        '</div><div class="site-body"><h3>' + esc(s.name) + '</h3><p>' + esc(s.address) + '</p></div></article>';
+    }).join("");
+    track.scrollLeft = x;
+    prepImages();
+  }
+  function setReorder(on) {
+    reorderOn = on;
+    var track = document.getElementById("homeSiteTrack");
+    track.classList.toggle("ad-reorder", on);
+    $("#adOrdBox").classList.toggle("on", on);
+    $("#adOrdToggle").textContent = on ? "순서 편집 끝내기" : "현장 순서 편집";
+    drawHomeCards();
+    if (on) toast("카드를 좌우로 끌어서 순서를 바꾼 뒤 저장하기를 누르세요.");
+  }
 
-      <section id="scheduleListView" class="table-wrap">
-        <table id="scheduleTable">
-          <thead>
-            <tr>
-              <th class="col-no">No.</th>
-              <th class="col-site">현장명</th>
-              <th class="col-content-wide">구분</th>
-              <th class="col-remarks">비고</th>
-              <th class="col-date">만기 도래일</th>
-              <th>금액</th>
-              <th>관리비 적용</th>
-              <th>태그</th>
-              <th class="col-manage">관리</th>
-            </tr>
-          </thead>
-          <tbody id="scheduleBody"></tbody>
-        </table>
-        <p id="scheduleEmptyMsg" class="empty-msg hidden">등록된 일정이 없습니다. "+ 일정 추가"로 등록해주세요.</p>
-      </section>
+  /* ---------------------------------------------------------- 저장 / 초기화 */
+  function save() {
+    busy(1);
+    var payload = {
+      text: C.text, images: C.images, contact: C.contact, meta: C.meta,
+      sites: C.sites, hero: C.hero, disinfect: C.disinfect, tank: C.tank,
+    };
+    fetch("/api/content", {
+      method: "PUT", headers: { "content-type": "application/json" }, body: JSON.stringify(payload),
+    }).then(function (r) { return r.json().then(function (d) { return { s: r.status, d: d }; }); })
+      .then(function (x) {
+        busy(0);
+        if (!x.d || !x.d.ok) { toast((x.d && x.d.error) || "저장에 실패했습니다.", 1); return; }
+        dirty = 0;
+        $("#adCount").textContent = "";
+        toast("저장했습니다. 화면을 새로 불러옵니다.");
+        setTimeout(function () { location.reload(); }, 700);
+      }).catch(function () { busy(0); toast("저장 중 연결이 끊겼습니다. 다시 시도해 주세요.", 1); });
+  }
 
-      <section id="scheduleCalendarView" class="calendar-view hidden">
-        <div class="calendar-header">
-          <button id="scheduleCalPrevBtn" class="btn btn-ghost btn-sm" type="button">◀</button>
-          <h3 id="scheduleCalTitle"></h3>
-          <button id="scheduleCalNextBtn" class="btn btn-ghost btn-sm" type="button">▶</button>
-          <button id="scheduleCalTodayBtn" class="btn btn-ghost btn-sm" type="button">오늘</button>
-        </div>
+  $("#adSave").onclick = save;
+  $("#adReset").onclick = function () {
+    if (!confirm("지금까지 수정한 모든 사진과 문구를 처음 상태로 되돌립니다. 계속할까요?")) return;
+    busy(1);
+    fetch("/api/content", { method: "DELETE" }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        busy(0);
+        if (!d.ok) { toast(d.error || "되돌리기에 실패했습니다.", 1); return; }
+        dirty = 0; toast("처음 상태로 되돌렸습니다."); setTimeout(function () { location.reload(); }, 700);
+      }).catch(function () { busy(0); toast("연결에 실패했습니다.", 1); });
+  };
 
-        <div id="scheduleCalNoDueWrap" class="cal-nodue hidden">
-          <span class="cal-nodue-label">만기일 미정</span>
-          <div id="scheduleCalNoDueList" class="cal-nodue-list"></div>
-        </div>
+  /* ------------------------------------------------------------------- 탭 */
+  function setTab(v) {
+    $$(".ad-tab").forEach(function (b) {
+      b.classList.toggle("on", v && (b.dataset.mode === v || b.dataset.panel === v));
+    });
+  }
+  $$(".ad-tab").forEach(function (b) {
+    b.onclick = function () {
+      if (b.dataset.mode) {
+        var m = b.dataset.mode;
+        closePanel();
+        mode = mode === m ? null : m;
+        textMode(mode === "text");
+        imgMode(mode === "img");
+        setTab(mode);
+      } else {
+        mode = null; textMode(false); imgMode(false);
+        var k = b.dataset.panel;
+        if (openPanelKey === k) { closePanel(); return; }
+        openPanel(k); setTab(k);
+      }
+    };
+  });
 
-        <div class="calendar-grid cal-weekday-row">
-          <div class="cal-weekday cal-sun">일</div>
-          <div class="cal-weekday">월</div>
-          <div class="cal-weekday">화</div>
-          <div class="cal-weekday">수</div>
-          <div class="cal-weekday">목</div>
-          <div class="cal-weekday">금</div>
-          <div class="cal-weekday cal-sat">토</div>
-        </div>
-        <div class="calendar-grid" id="scheduleCalDays"></div>
+  window.addEventListener("beforeunload", function (e) {
+    if (dirty) { e.preventDefault(); e.returnValue = ""; }
+  });
 
-        <section id="scheduleCalDetail" class="cal-detail hidden">
-          <div class="cal-detail-header">
-            <h4 id="scheduleCalDetailTitle"></h4>
-            <button id="scheduleCalAddForDateBtn" class="btn btn-primary btn-sm" type="button">+ 이 날짜에 추가</button>
-          </div>
-          <div id="scheduleCalDetailList"></div>
-          <p id="scheduleCalDetailEmpty" class="empty-msg hidden">이 날짜가 만기 도래일인 일정이 없습니다.</p>
-        </section>
-      </section>
-    </div>
-
-    <!-- 현장별 관리규약 -->
-    <div id="siteRulesSection" class="hidden">
-      <section class="toolbar">
-        <div class="filters site-rules-upload-group">
-          <select id="ruleUploadSite">
-            <option value="">현장 선택</option>
-          </select>
-          <input id="ruleUploadFile" type="file" />
-          <button id="ruleUploadBtn" class="btn btn-primary">업로드</button>
-        </div>
-      </section>
-      <p id="ruleUploadError" class="error-msg"></p>
-
-      <section class="table-wrap">
-        <table id="siteRulesTable">
-          <thead>
-            <tr>
-              <th class="col-site">현장</th>
-              <th class="col-date">최신 개정일</th>
-              <th class="col-manage">다운로드</th>
-            </tr>
-          </thead>
-          <tbody id="siteRulesBody"></tbody>
-        </table>
-      </section>
-      <p id="siteRulesEmptyMsg" class="empty-msg hidden">등록된 현장이 없습니다. 상단에서 "현장 관리"로 현장을 먼저 등록해주세요.</p>
-    </div>
-  </div>
-
-  <!-- 현장 관리 모달 -->
-  <div id="siteModal" class="modal-overlay hidden">
-    <div class="modal-box">
-      <h2>현장 관리</h2>
-      <div class="site-add-row">
-        <input id="siteNewName" type="text" placeholder="새 현장명 입력" />
-        <button id="siteAddBtn" class="btn btn-primary">추가</button>
-      </div>
-      <ul id="siteList" class="site-list"></ul>
-      <p id="siteError" class="error-msg"></p>
-      <div class="modal-actions">
-        <button id="siteModalCloseBtn" class="btn btn-ghost">닫기</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="/vendor/exceljs.min.js"></script>
-  <script src="/app.js"></script>
-</body>
-</html>
+  } catch (err) {
+    var bar = document.createElement("div");
+    bar.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:99999;background:#a3271b;color:#fff;" +
+      "font:13px/1.5 system-ui,sans-serif;padding:10px 14px;white-space:pre-wrap;word-break:break-all";
+    bar.textContent = "관리자 기능 오류: " + (err && err.message ? err.message : String(err)) +
+      "\n(이 문구를 캡처해서 보내주세요)";
+    document.documentElement.appendChild(bar);
+  }
+})();
+</script></body></html>
